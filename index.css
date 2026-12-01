@@ -137,3 +137,19 @@
         height: calc(100dvh - 224px);
       }
     }
+.planner { padding: 18px 28px; border-bottom: 1px solid #d9e2da; }
+.planner h2 { margin: 0 0 14px; font-size: 20px; }
+#trip-form { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; }
+#trip-form label { display: flex; flex-direction: column; gap: 5px; font-size: 13px; font-weight: 600; }
+#trip-form input, #trip-form select { width: 100%; min-width: 0; max-width: none; }
+select { font: inherit; padding: 10px; border: 1px solid #bdcec1; border-radius: 8px; background: white; color: #18332b; }
+.plan-actions { display: flex; align-items: end; gap: 8px; }
+#plan { background: #187650; color: white; }
+button:disabled { opacity: .55; cursor: wait; }
+.assumptions { margin-top: 14px; font-size: 12px; line-height: 1.6; }
+#trip-status { margin-top: 12px; font-size: 14px; }
+#itinerary { font-size: 13px; line-height: 1.8; padding-left: 22px; }
+#itinerary:empty { display: none; }
+.trip-marker { border-radius: 50%; background: #163a86; color: white; border: 2px solid white; text-align: center; line-height: 24px; font-weight: 700; box-shadow: 0 1px 5px #555; }
+#map { height: 65dvh; min-height: 400px; }
+@media (max-width: 600px) { .planner { padding: 16px 18px; } }

@@ -21,49 +21,6 @@ function parseCSV(text) {
 const status = document.querySelector('#status');
 const search = document.querySelector('#search');
 const reset = document.querySelector('#reset');
-// TODO: Add a nearest-EV-stations feature for the algorithms class:
-// accept a user location, compute Haversine (straight-line geographic) distances,
-// select the k nearest stations, and show their distances on the map.
-// Compare a brute-force baseline with an optimized selection/search algorithm
-// and document time/space complexity. Handle location permission denial or
-// manual location entry. Implementation intentionally deferred.
-//
-// TODO (greedy feature): Plan a trip with the fewest charging stops.
-// Add origin, destination, vehicle range, and starting remaining range inputs.
-// For a fixed route, order compatible stations by distance along that route;
-// repeatedly choose the farthest reachable station toward the destination.
-// This minimizes stops only under the simplified assumptions of a fixed route,
-// full recharge at every stop, identical vehicle range after each recharge,
-// and no charging-time, price, or detour differences. Report an unreachable
-// trip if no station allows forward progress. After sorting (O(n log n)),
-// a forward scan can select stops in O(n) time.
-// Show numbered stops and explain each choice in the UI.
-//
-// TODO (dynamic programming feature): Optimize charging cost or total trip time.
-// Add battery capacity, initial charge, minimum arrival reserve, consumption,
-// and explicit station price/charging-rate inputs (or labeled demo values).
-// On a fixed route, use state DP[i][b]: minimum cost to arrive at stop i with
-// b discrete battery units. From each reachable state, consider buying q units
-// and driving to a later reachable stop j; relax DP[j][b + q - energy(i, j)].
-// Start at the origin with its initial battery; choose the cheapest destination
-// state meeting the reserve. Include origin/destination as route nodes, bound
-// b + q by capacity, and round energy use conservatively for discrete units.
-// Store predecessor states and charge amounts to reconstruct the itinerary.
-// With n route nodes and B battery units, a simple implementation considers
-// O(n^2 * B^2) transitions and uses O(n * B) state/predecessor space.
-// Explain that battery discretization trades accuracy for runtime. Compare
-// against greedy on the SAME objective to show when local choices cost more.
-//
-// TODO (shared prerequisites and classroom UI): The CSV provides coordinates,
-// but road routes, travel energy, reliable numeric prices, and live availability
-// need additional data or clearly labeled simulation assumptions. Straight-line
-// distance is suitable for nearby search; driving plans need route distances.
-// Filter by connector compatibility and access rules before planning. Provide
-// a small sample route, algorithm selector, objective label, selected stops,
-// and operation counts so students can compare outcomes. For tiny examples,
-// check DP against exhaustive search; cover unreachable trips, exact range
-// boundaries, and a cheaper station that requires an extra stop.
-// All features above are design ideas only; no algorithm is implemented yet.
 async function initialize() {
   try {
     if (!window.L) throw new Error('Leaflet could not load. Check your internet connection and reload.');
@@ -75,6 +32,11 @@ async function initialize() {
     const response = await fetch('./mi_stations.csv');
     if (!response.ok) throw new Error(`Could not load station data (${response.status}).`);
     const rows = parseCSV(await response.text());
+    const cities = [...new Set(rows.map(row => row.City.trim()).filter(Boolean))].sort();
+    const suggestions = document.querySelector('#cities');
+    suggestions.replaceChildren(...cities.map(city => {
+      const option = document.createElement('option'); option.value = city; return option;
+    }));
     const stations = rows.filter(s => s.Latitude.trim() && s.Longitude.trim()
       && Number.isFinite(Number(s.Latitude)) && Number.isFinite(Number(s.Longitude))
       && Math.abs(Number(s.Latitude)) <= 90 && Math.abs(Number(s.Longitude)) <= 180);
@@ -114,9 +76,74 @@ async function initialize() {
     search.addEventListener('input', render);
     reset.addEventListener('click', () => { search.value = ''; render(); });
     render();
+    initializePlanner(map);
   } catch (error) {
-    status.textContent = `${error.message} Serve this folder with python3 -m http.server 8000 and open http://localhost:8000.`;
+    status.textContent = `${error.message} Start the planner with .venv/bin/python server.py and open http://localhost:8000.`;
     console.error(error);
   }
 }
 initialize();
+
+function initializePlanner(map) {
+  const form = document.querySelector('#trip-form');
+  const button = document.querySelector('#plan');
+  const message = document.querySelector('#trip-status');
+  const itinerary = document.querySelector('#itinerary');
+  const route = L.featureGroup().addTo(map);
+  let requestId = 0;
+  button.disabled = false;
+  form.elements.algorithm.addEventListener('change', () => {
+    const input = form.elements.candidates;
+    input.max = form.elements.algorithm.value === 'bnb' ? '8' : '40';
+    if (Number(input.value) > Number(input.max)) input.value = input.max;
+  });
+  document.querySelector('#clear-route').addEventListener('click', () => {
+    requestId++;
+    route.clearLayers(); itinerary.replaceChildren(); message.textContent = '';
+    button.disabled = false;
+  });
+  form.addEventListener('submit', async event => {
+    event.preventDefault();
+    const current = ++requestId;
+    route.clearLayers(); itinerary.replaceChildren();
+    button.disabled = true;
+    message.textContent = 'Finding roads and planning charging stops… This may take a minute.';
+    try {
+      const response = await fetch('/api/plan', {
+        method: 'POST', headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(Object.fromEntries(new FormData(form)))
+      });
+      if (current !== requestId) return;
+      if (response.status === 501 || response.status === 404) throw new Error('Start the Python planner with .venv/bin/python server.py. The static file server cannot run algorithms.');
+      const result = await response.json();
+      if (!response.ok) throw new Error(result.error || 'Could not plan this trip.');
+      const warning = result.complete ? '' : ' Search node limit reached; optimality is not established.';
+      if (!result.feasible) {
+        message.textContent = (result.complete ? 'No feasible plan among these candidates. Increase starting charge, candidate limit, or corridor width, or reduce the reserve.' : 'Search limit reached without finding a plan. Try dynamic programming.') + warning;
+        return;
+      }
+      const minutes = hours => `${Math.round(hours * 60)} min`;
+      message.textContent = `${{ dp: 'Dynamic programming', greedy: 'Greedy', bnb: 'Branch-and-bound' }[result.algorithm]}: ${result.miles.toFixed(1)} miles · total ${minutes(result.total_hours)} · driving ${minutes(result.drive_hours)} · charging + overhead ${minutes(result.charge_hours)} · ${result.stops.length} charging stops · ${result.candidates} candidates.${warning}`;
+      result.legs.forEach(points => { if (points.length) L.polyline(points, { color: '#285cce', weight: 5 }).addTo(route); });
+      const marker = (point, label, text) => {
+        const icon = L.divIcon({ className: 'trip-marker', html: label, iconSize: [28, 28], iconAnchor: [14, 14] });
+        const popup = document.createElement('div'); popup.textContent = text;
+        L.marker([point.lat, point.lon], { icon }).bindPopup(popup).addTo(route);
+      };
+      result.endpoints.forEach((point, i) => marker(point, i ? 'E' : 'S', point.name));
+      result.stops.forEach((stop, i) => {
+        const text = `${i + 1}. ${stop.name}: ${stop.arrive_kwh.toFixed(1)} → ${stop.depart_kwh.toFixed(1)} kWh · ${stop.power_kw} kW · ${minutes(stop.charge_hours)} including overhead`;
+        marker(stop, String(i + 1), text);
+        const item = document.createElement('li'); item.textContent = text; itinerary.append(item);
+      });
+      if (!result.stops.length) {
+        const item = document.createElement('li'); item.textContent = 'Drive directly to the destination; no charging needed.'; itinerary.append(item);
+      }
+      map.fitBounds(route.getBounds(), { padding: [30, 30] });
+    } catch (error) {
+      if (current === requestId) message.textContent = error.message;
+    } finally {
+      if (current === requestId) button.disabled = false;
+    }
+  });
+}
