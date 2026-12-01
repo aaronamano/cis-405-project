@@ -1,0 +1,139 @@
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: system-ui, sans-serif;
+      color: #18332b;
+      background: #f6f8f5;
+    }
+
+    header {
+      padding: 22px 28px;
+      border-bottom: 1px solid #d9e2da;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    h1 {
+      font-size: clamp(20px, 3vw, 28px);
+      margin: 4px 0;
+      letter-spacing: -.7px;
+    }
+
+    .eyebrow {
+      font-size: 11px;
+      font-weight: 750;
+      letter-spacing: 2px;
+      color: #347558;
+    }
+
+    p {
+      margin: 0;
+      font-size: 14px;
+      color: #577064;
+    }
+
+    .controls {
+      display: flex;
+      gap: 12px;
+      align-items: center;
+      flex-wrap: wrap;
+      padding: 16px 28px;
+    }
+
+    input {
+      flex: 1;
+      min-width: 180px;
+      max-width: 440px;
+    }
+
+    input,
+    button {
+      font: inherit;
+      padding: 10px 14px;
+      border: 1px solid #bdcec1;
+      border-radius: 8px;
+      background: white;
+      color: #18332b;
+    }
+
+    button {
+      cursor: pointer;
+      font-weight: 600;
+    }
+
+    button:hover {
+      background: #e8f0e9;
+    }
+
+    input:focus-visible,
+    button:focus-visible {
+      outline: 3px solid #65b58c;
+      outline-offset: 2px;
+    }
+
+    #status {
+      font-size: 13px;
+      margin-left: auto;
+    }
+
+    #map {
+      height: calc(100dvh - 177px);
+      min-height: 400px;
+    }
+
+    .legend {
+      white-space: nowrap;
+      font-size: 13px;
+    }
+
+    .dot {
+      display: inline-block;
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: #187650;
+      margin-right: 7px;
+    }
+
+    .leaflet-popup-content {
+      line-height: 1.55;
+      min-width: 220px;
+    }
+
+    .leaflet-popup-content h2 {
+      font-size: 16px;
+      margin: 0 0 8px;
+    }
+
+    .leaflet-popup-content p {
+      margin: 5px 0;
+      font-size: 13px;
+    }
+
+    @media (max-width: 600px) {
+      header {
+        padding: 18px;
+      }
+
+      .legend {
+        display: none;
+      }
+
+      .controls {
+        padding: 12px 18px;
+      }
+
+      #status {
+        width: 100%;
+        margin: 0;
+      }
+
+      #map {
+        height: calc(100dvh - 224px);
+      }
+    }

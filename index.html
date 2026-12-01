@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Michigan Charging Stations</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+  <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+  <header>
+    <div><span class="eyebrow">EXPLORE MICHIGAN</span>
+      <h1>Charging stations</h1>
+      <p>Find electric vehicle charging across the Great Lakes State.</p>
+    </div>
+    <span class="legend"><span class="dot"></span>EV charging station</span>
+  </header>
+  <main>
+    <div class="controls">
+      <input id="search" type="search" aria-label="Search stations by name, city, or ZIP"
+        placeholder="Search name, city, or ZIP…" disabled>
+      <button id="reset" type="button" disabled>Show all stations</button>
+      <span id="status" role="status" aria-live="polite">Loading stations…</span>
+    </div>
+    <div id="map" aria-label="Map of Michigan charging stations"></div>
+  </main>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="index.js"></script>
+</body>
+
+</html>
