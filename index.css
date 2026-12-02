@@ -143,6 +143,10 @@
 #trip-form label { display: flex; flex-direction: column; gap: 5px; font-size: 13px; font-weight: 600; }
 #trip-form input, #trip-form select { width: 100%; min-width: 0; max-width: none; }
 select { font: inherit; padding: 10px; border: 1px solid #bdcec1; border-radius: 8px; background: white; color: #18332b; }
+.address { grid-column: 1 / -1; display: grid; grid-template-columns: 2fr 1.4fr 1fr 1fr; gap: 12px; margin: 0; padding: 10px 14px 14px; border: 1px solid #d9e2da; border-radius: 10px; }
+.address legend { padding: 0 6px; font-size: 13px; font-weight: 750; color: #347558; }
+#trip-form .address input[readonly] { background: #eef3ef; color: #577064; cursor: not-allowed; }
+@media (max-width: 700px) { .address { grid-template-columns: 1fr 1fr; } .address .street { grid-column: 1 / -1; } }
 .plan-actions { display: flex; align-items: end; gap: 8px; }
 #plan { background: #187650; color: white; }
 button:disabled { opacity: .55; cursor: wait; }

@@ -21,9 +21,23 @@
     <section class="planner" aria-labelledby="planner-title">
       <h2 id="planner-title">Plan an EV trip</h2>
       <form id="trip-form">
-        <label>Start destination<input name="start" list="cities" value="Dearborn" required placeholder="City or latitude, longitude"></label>
-        <label>End destination<input name="end" list="cities" value="Traverse City" required placeholder="City or latitude, longitude"></label>
-        <datalist id="cities"><option value="Dearborn"><option value="Grand Rapids"><option value="Traverse City"><option value="Marquette"></datalist>
+        <fieldset class="address">
+          <legend>Start</legend>
+          <label class="street">Address<input name="start_street" value="20900 Oakwood Blvd" required placeholder="House number and street" autocomplete="off"></label>
+          <label>City<input name="start_city" list="mi-cities" value="Dearborn" required autocomplete="off"></label>
+          <label>State<input name="start_state" value="Michigan" readonly tabindex="-1"></label>
+          <label>ZIP code<input name="start_zip" list="start-zips" value="48124" required inputmode="numeric" pattern="\d{5}" maxlength="5" autocomplete="off"></label>
+        </fieldset>
+        <fieldset class="address">
+          <legend>End</legend>
+          <label class="street">Address<input name="end_street" value="400 Boardman Ave" required placeholder="House number and street" autocomplete="off"></label>
+          <label>City<input name="end_city" list="mi-cities" value="Traverse City" required autocomplete="off"></label>
+          <label>State<input name="end_state" value="Michigan" readonly tabindex="-1"></label>
+          <label>ZIP code<input name="end_zip" list="end-zips" value="49684" required inputmode="numeric" pattern="\d{5}" maxlength="5" autocomplete="off"></label>
+        </fieldset>
+        <datalist id="mi-cities"></datalist>
+        <datalist id="start-zips"></datalist>
+        <datalist id="end-zips"></datalist>
         <label>Algorithm<select name="algorithm"><option value="dp">Dynamic programming — minimum time</option><option value="greedy">Greedy — farthest reachable, full recharge</option><option value="bnb">Branch-and-bound — small instances</option></select></label>
         <label>Battery capacity (kWh)<input name="capacity" type="number" min="5" max="200" step="0.5" value="75" required></label>
         <label>Starting charge (%)<input name="initial" type="number" min="0" max="100" step="any" value="90" required></label>
@@ -35,7 +49,7 @@
         <label>Maximum candidate chargers<input name="candidates" type="number" min="1" max="40" value="20" required></label>
         <div class="plan-actions"><button id="plan" type="submit" disabled>Plan trip</button><button id="clear-route" type="button">Clear route</button></div>
       </form>
-      <p class="assumptions">Choose a Michigan city from the suggestions (including Detroit), or enter latitude, longitude. City locations are approximated from station coordinates; use coordinates for a precise endpoint. Uses online OSRM road routing and public CCS/J1772 stations. Trip coordinates are sent to the routing service; internet is required. Assumed constant power: DC fast 150 kW; Level 2 7.2 kW. No live availability or traffic. Results are limited to candidate stations within the corridor; battery steps round energy use up. Branch-and-bound allows 8 candidates and 100,000 search nodes.</p>
+      <p class="assumptions">Enter a full Michigan street address. The house number must exist; addresses are checked with OpenStreetMap's Nominatim service, and a street, city or ZIP code alone is not accepted. Uses online OSRM road routing and public CCS/J1772 stations. Trip coordinates are sent to the routing service; internet is required. Assumed constant power: DC fast 150 kW; Level 2 7.2 kW. No live availability or traffic. Results are limited to candidate stations within the corridor; battery steps round energy use up. Branch-and-bound allows 8 candidates and 100,000 search nodes.</p>
       <div id="trip-status" role="status" aria-live="polite"></div>
       <ol id="itinerary"></ol>
     </section>

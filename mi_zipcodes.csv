@@ -1,0 +1,1160 @@
+zip,city,county,lat,lon
+48001,Algonac,St. Clair,42.6367,-82.5866
+48002,Allenton,St. Clair,42.9388,-82.9198
+48003,Almont,Lapeer,42.926,-83.0362
+48004,Anchorville,St. Clair,42.8241,-82.6652
+48005,Armada,Macomb,42.8409,-82.8899
+48006,Avoca,St. Clair,43.0752,-82.6955
+48007,Troy,Oakland,42.6061,-83.2976
+48009,Birmingham,Oakland,42.5444,-83.2133
+48012,Birmingham,Oakland,42.5467,-83.2113
+48014,Capac,St. Clair,43.0263,-82.9298
+48015,Center Line,Macomb,42.4788,-83.0248
+48017,Clawson,Oakland,42.5365,-83.1503
+48021,Eastpointe,Macomb,42.4658,-82.9459
+48022,Emmett,St. Clair,42.9872,-82.7854
+48023,Fair Haven,St. Clair,42.7023,-82.6688
+48025,Franklin,Oakland,42.5219,-83.2519
+48026,Fraser,Macomb,42.5423,-82.947
+48027,Goodells,St. Clair,42.9443,-82.6916
+48028,Harsens Island,St. Clair,42.585,-82.586
+48030,Hazel Park,Oakland,42.4608,-83.0982
+48032,Jeddo,St. Clair,43.1223,-82.5998
+48033,Southfield,Oakland,42.4723,-83.294
+48034,Southfield,Oakland,42.4969,-83.2911
+48035,Clinton Township,Macomb,42.5512,-82.9167
+48036,Clinton Township,Macomb,42.5938,-82.9133
+48037,Southfield,Oakland,42.5675,-83.15
+48038,Clinton Township,Macomb,42.6206,-82.9608
+48039,Marine City,St. Clair,42.6859,-82.5499
+48040,Marysville,St. Clair,42.9135,-82.4813
+48041,Memphis,St. Clair,42.941,-82.8046
+48042,Macomb,Macomb,42.6735,-82.9163
+48043,Mount Clemens,Macomb,42.5978,-82.8823
+48044,Macomb,Macomb,42.6442,-82.8985
+48045,Harrison Township,Macomb,42.5877,-82.8215
+48046,Mount Clemens,Macomb,42.5973,-82.878
+48047,New Baltimore,Macomb,42.673,-82.7753
+48048,New Haven,Macomb,42.7443,-82.8042
+48049,North Street,St. Clair,43.0349,-82.5748
+48050,New Haven,Macomb,42.7859,-82.7979
+48051,New Baltimore,Macomb,42.6938,-82.8207
+48054,East China,St. Clair,42.7769,-82.5437
+48059,Fort Gratiot,St. Clair,43.0888,-82.4905
+48060,Port Huron,St. Clair,42.9958,-82.4599
+48061,Port Huron,St. Clair,42.9709,-82.4249
+48062,Richmond,Macomb,42.8389,-82.7996
+48063,Columbus,St. Clair,42.8892,-82.6675
+48064,Casco,St. Clair,42.7674,-82.6728
+48065,Romeo,Macomb,42.84,-83.0388
+48066,Roseville,Macomb,42.5034,-82.9387
+48067,Royal Oak,Oakland,42.4906,-83.1366
+48068,Royal Oak,Oakland,42.4895,-83.1446
+48069,Pleasant Ridge,Oakland,42.471,-83.1438
+48070,Huntington Woods,Oakland,42.4825,-83.1749
+48071,Madison Heights,Oakland,42.5016,-83.1027
+48072,Berkley,Oakland,42.5028,-83.1887
+48073,Royal Oak,Oakland,42.519,-83.157
+48074,Smiths Creek,St. Clair,42.9051,-82.5679
+48075,Southfield,Oakland,42.4638,-83.2255
+48076,Southfield,Oakland,42.4981,-83.2058
+48079,Saint Clair,St. Clair,42.8255,-82.5133
+48080,Saint Clair Shores,Macomb,42.4706,-82.9022
+48081,Saint Clair Shores,Macomb,42.4941,-82.899
+48082,Saint Clair Shores,Macomb,42.5269,-82.8841
+48083,Troy,Oakland,42.5597,-83.1138
+48084,Troy,Oakland,42.5627,-83.1799
+48085,Troy,Oakland,42.6006,-83.1198
+48086,Southfield,Oakland,42.4734,-83.2219
+48088,Warren,Macomb,42.5164,-82.9832
+48089,Warren,Macomb,42.4685,-82.9974
+48090,Warren,Macomb,42.4775,-83.0277
+48091,Warren,Macomb,42.4665,-83.0593
+48092,Warren,Macomb,42.5125,-83.0643
+48093,Warren,Macomb,42.5149,-82.9968
+48094,Washington,Macomb,42.7262,-83.0268
+48095,Washington,Macomb,42.7682,-83.0395
+48096,Ray,Macomb,42.754,-82.9163
+48097,Yale,St. Clair,43.126,-82.8295
+48098,Troy,Oakland,42.5991,-83.1789
+48099,Troy,Oakland,42.5876,-83.1737
+48101,Allen Park,Wayne,42.2522,-83.212
+48103,Ann Arbor,Washtenaw,42.2794,-83.784
+48104,Ann Arbor,Washtenaw,42.2694,-83.7282
+48105,Ann Arbor,Washtenaw,42.3042,-83.7068
+48106,Ann Arbor,Washtenaw,42.2535,-83.8366
+48107,Ann Arbor,Washtenaw,42.2535,-83.8366
+48108,Ann Arbor,Washtenaw,42.2328,-83.7015
+48109,Ann Arbor,Washtenaw,42.2776,-83.7409
+48110,Azalia,Monroe,42.0082,-83.6643
+48111,Belleville,Wayne,42.1949,-83.4854
+48112,Belleville,Wayne,42.2048,-83.4852
+48113,Ann Arbor,Washtenaw,42.2535,-83.8366
+48114,Brighton,Livingston,42.57,-83.7484
+48115,Bridgewater,Washtenaw,42.1602,-83.9117
+48116,Brighton,Livingston,42.5371,-83.7756
+48117,Carleton,Monroe,42.0529,-83.3755
+48118,Chelsea,Washtenaw,42.3207,-84.0334
+48120,Dearborn,Wayne,42.3223,-83.1763
+48121,Dearborn,Wayne,42.2399,-83.1508
+48122,Melvindale,Wayne,42.2812,-83.1826
+48123,Dearborn,Wayne,42.2399,-83.1508
+48124,Dearborn,Wayne,42.2941,-83.2536
+48125,Dearborn Heights,Wayne,42.2768,-83.2606
+48126,Dearborn,Wayne,42.3349,-83.1801
+48127,Dearborn Heights,Wayne,42.3353,-83.2864
+48128,Dearborn,Wayne,42.32,-83.2701
+48130,Dexter,Washtenaw,42.3583,-83.9
+48131,Dundee,Monroe,41.9514,-83.6522
+48133,Erie,Monroe,41.7829,-83.4958
+48134,Flat Rock,Wayne,42.1055,-83.2795
+48135,Garden City,Wayne,42.3242,-83.3402
+48136,Garden City,Wayne,42.2399,-83.1508
+48137,Gregory,Livingston,42.496,-84.0847
+48138,Grosse Ile,Wayne,42.1352,-83.1561
+48139,Hamburg,Livingston,42.4523,-83.8147
+48140,Ida,Monroe,41.8549,-83.5916
+48141,Inkster,Wayne,42.294,-83.3146
+48143,Lakeland,Livingston,42.4573,-83.8366
+48144,Lambertville,Monroe,41.7531,-83.6259
+48145,La Salle,Monroe,41.8585,-83.4715
+48146,Lincoln Park,Wayne,42.2422,-83.1807
+48150,Livonia,Wayne,42.3615,-83.3649
+48151,Livonia,Wayne,42.3684,-83.3527
+48152,Livonia,Wayne,42.4258,-83.3636
+48153,Livonia,Wayne,42.3684,-83.3527
+48154,Livonia,Wayne,42.3958,-83.3772
+48157,Luna Pier,Monroe,41.8146,-83.4382
+48158,Manchester,Washtenaw,42.1555,-84.0332
+48159,Maybee,Monroe,42.0288,-83.5179
+48160,Milan,Monroe,42.0914,-83.6776
+48161,Monroe,Monroe,41.908,-83.4719
+48162,Monroe,Monroe,41.9293,-83.4448
+48164,New Boston,Wayne,42.1449,-83.3589
+48165,New Hudson,Oakland,42.5076,-83.6342
+48166,Newport,Monroe,41.9766,-83.2804
+48167,Northville,Wayne,42.4262,-83.4794
+48168,Northville,Wayne,42.4086,-83.4978
+48169,Pinckney,Livingston,42.4596,-83.9099
+48170,Plymouth,Wayne,42.3688,-83.4799
+48173,Rockwood,Wayne,42.0731,-83.2127
+48174,Romulus,Wayne,42.2223,-83.3966
+48175,Salem,Washtenaw,42.4056,-83.5781
+48176,Saline,Washtenaw,42.1698,-83.7849
+48177,Samaria,Monroe,41.8076,-83.5793
+48178,South Lyon,Oakland,42.4567,-83.659
+48179,South Rockwood,Monroe,42.0624,-83.2663
+48180,Taylor,Wayne,42.2317,-83.2673
+48182,Temperance,Monroe,41.7682,-83.5797
+48183,Trenton,Wayne,42.1382,-83.2179
+48184,Wayne,Wayne,42.2768,-83.3758
+48185,Westland,Wayne,42.3358,-83.3846
+48186,Westland,Wayne,42.289,-83.3686
+48187,Canton,Wayne,42.332,-83.4695
+48188,Canton,Wayne,42.291,-83.465
+48189,Whitmore Lake,Washtenaw,42.4289,-83.7828
+48190,Whittaker,Washtenaw,42.1244,-83.5946
+48191,Willis,Washtenaw,42.1292,-83.5687
+48192,Wyandotte,Wayne,42.2084,-83.1616
+48193,Riverview,Wayne,42.1782,-83.2461
+48195,Southgate,Wayne,42.2044,-83.1999
+48197,Ypsilanti,Washtenaw,42.2325,-83.6336
+48198,Ypsilanti,Washtenaw,42.2439,-83.583
+48201,Detroit,Wayne,42.3474,-83.0604
+48202,Detroit,Wayne,42.377,-83.0796
+48203,Highland Park,Wayne,42.4212,-83.1009
+48204,Detroit,Wayne,42.3661,-83.1422
+48205,Detroit,Wayne,42.4313,-82.9813
+48206,Detroit,Wayne,42.3749,-83.1087
+48207,Detroit,Wayne,42.3524,-83.0271
+48208,Detroit,Wayne,42.3495,-83.0927
+48209,Detroit,Wayne,42.3097,-83.1155
+48210,Detroit,Wayne,42.3376,-83.1303
+48211,Detroit,Wayne,42.3809,-83.0409
+48212,Hamtramck,Wayne,42.4081,-83.0583
+48213,Detroit,Wayne,42.3982,-82.9925
+48214,Detroit,Wayne,42.3669,-82.9938
+48215,Detroit,Wayne,42.3773,-82.9513
+48216,Detroit,Wayne,42.3275,-83.0827
+48217,Detroit,Wayne,42.2719,-83.1545
+48218,River Rouge,Wayne,42.2692,-83.1364
+48219,Detroit,Wayne,42.426,-83.2495
+48220,Ferndale,Oakland,42.4586,-83.1363
+48221,Detroit,Wayne,42.426,-83.15
+48222,Detroit,Wayne,42.2399,-83.1508
+48223,Detroit,Wayne,42.3945,-83.2454
+48224,Detroit,Wayne,42.4098,-82.9441
+48225,Harper Woods,Wayne,42.4377,-82.9289
+48226,Detroit,Wayne,42.3333,-83.0484
+48227,Detroit,Wayne,42.3883,-83.1937
+48228,Detroit,Wayne,42.3547,-83.2168
+48229,Ecorse,Wayne,42.2519,-83.1489
+48230,Grosse Pointe,Wayne,42.3847,-82.9244
+48231,Detroit,Wayne,42.3314,-83.0458
+48232,Detroit,Wayne,42.3314,-83.0458
+48233,Detroit,Wayne,42.2399,-83.1508
+48234,Detroit,Wayne,42.4337,-83.0434
+48235,Detroit,Wayne,42.4261,-83.1951
+48236,Grosse Pointe,Wayne,42.4274,-82.9002
+48237,Oak Park,Oakland,42.4662,-83.184
+48238,Detroit,Wayne,42.3959,-83.1411
+48239,Redford,Wayne,42.3756,-83.2889
+48240,Redford,Wayne,42.4264,-83.3017
+48242,Detroit,Wayne,42.2166,-83.3532
+48243,Detroit,Wayne,42.3314,-83.0458
+48244,Detroit,Wayne,42.2399,-83.1508
+48255,Detroit,Wayne,42.3314,-83.0458
+48260,Detroit,Wayne,42.2399,-83.1508
+48264,Detroit,Wayne,42.3314,-83.0458
+48265,Detroit,Wayne,42.2399,-83.1508
+48266,Detroit,Wayne,42.2399,-83.1508
+48267,Detroit,Wayne,42.3314,-83.0458
+48268,Detroit,Wayne,42.3314,-83.0458
+48269,Detroit,Wayne,42.3314,-83.0458
+48272,Detroit,Wayne,42.3314,-83.0458
+48275,Detroit,Wayne,42.3314,-83.0458
+48277,Detroit,Wayne,42.2399,-83.1508
+48278,Detroit,Wayne,42.2399,-83.1508
+48279,Detroit,Wayne,42.3314,-83.0458
+48288,Detroit,Wayne,42.2399,-83.1508
+48301,Bloomfield Hills,Oakland,42.5445,-83.2792
+48302,Bloomfield Hills,Oakland,42.5848,-83.2821
+48303,Bloomfield Hills,Oakland,42.5836,-83.2455
+48304,Bloomfield Hills,Oakland,42.587,-83.2359
+48306,Rochester,Oakland,42.7262,-83.1566
+48307,Rochester,Oakland,42.6593,-83.1225
+48308,Rochester,Oakland,42.6806,-83.1338
+48309,Rochester,Oakland,42.6626,-83.1837
+48310,Sterling Heights,Macomb,42.5648,-83.0701
+48311,Sterling Heights,Macomb,42.5803,-83.0302
+48312,Sterling Heights,Macomb,42.5592,-83.0029
+48313,Sterling Heights,Macomb,42.6005,-82.9998
+48314,Sterling Heights,Macomb,42.6124,-83.0345
+48315,Utica,Macomb,42.671,-82.9988
+48316,Utica,Macomb,42.6885,-83.0548
+48317,Utica,Macomb,42.6413,-83.0504
+48318,Utica,Macomb,42.6261,-83.0335
+48320,Keego Harbor,Oakland,42.6114,-83.3356
+48321,Auburn Hills,Oakland,42.6601,-83.3863
+48322,West Bloomfield,Oakland,42.5424,-83.3793
+48323,West Bloomfield,Oakland,42.5683,-83.3805
+48324,West Bloomfield,Oakland,42.5961,-83.3819
+48325,West Bloomfield,Oakland,42.6601,-83.3863
+48326,Auburn Hills,Oakland,42.6583,-83.2375
+48327,Waterford,Oakland,42.6438,-83.4076
+48328,Waterford,Oakland,42.6429,-83.3546
+48329,Waterford,Oakland,42.6877,-83.3879
+48330,Drayton Plains,Oakland,42.6754,-83.3637
+48331,Farmington,Oakland,42.5051,-83.4072
+48332,Farmington,Oakland,42.4645,-83.3763
+48333,Farmington,Oakland,42.4645,-83.3763
+48334,Farmington,Oakland,42.5065,-83.3484
+48335,Farmington,Oakland,42.4617,-83.4053
+48336,Farmington,Oakland,42.4656,-83.3638
+48340,Pontiac,Oakland,42.668,-83.2893
+48341,Pontiac,Oakland,42.6294,-83.3041
+48342,Pontiac,Oakland,42.6439,-83.2792
+48343,Pontiac,Oakland,42.6389,-83.291
+48346,Clarkston,Oakland,42.7239,-83.4232
+48347,Clarkston,Oakland,42.6601,-83.3863
+48348,Clarkston,Oakland,42.7605,-83.404
+48350,Davisburg,Oakland,42.7496,-83.5358
+48353,Hartland,Livingston,42.6356,-83.7147
+48356,Highland,Oakland,42.6692,-83.5895
+48357,Highland,Oakland,42.6595,-83.637
+48359,Lake Orion,Oakland,42.7231,-83.2769
+48360,Lake Orion,Oakland,42.7429,-83.272
+48361,Lake Orion,Oakland,42.7845,-83.2397
+48362,Lake Orion,Oakland,42.7763,-83.2748
+48363,Oakland,Oakland,42.7732,-83.1711
+48366,Lakeville,Oakland,42.8214,-83.1502
+48367,Leonard,Oakland,42.8437,-83.1406
+48370,Oxford,Oakland,42.8265,-83.2005
+48371,Oxford,Oakland,42.8223,-83.2829
+48374,Novi,Oakland,42.4735,-83.5224
+48375,Novi,Oakland,42.4604,-83.4577
+48376,Novi,Oakland,42.471,-83.4748
+48377,Novi,Oakland,42.4992,-83.4773
+48380,Milford,Oakland,42.602,-83.6508
+48381,Milford,Oakland,42.5758,-83.5924
+48382,Commerce Township,Oakland,42.5834,-83.5009
+48383,White Lake,Oakland,42.658,-83.5398
+48386,White Lake,Oakland,42.641,-83.4738
+48387,Union Lake,Oakland,42.6148,-83.4469
+48390,Walled Lake,Oakland,42.5582,-83.4773
+48391,Walled Lake,Oakland,42.5378,-83.481
+48393,Wixom,Oakland,42.534,-83.5285
+48397,Warren,Macomb,42.4917,-83.0402
+48401,Applegate,Sanilac,43.3619,-82.6479
+48410,Argyle,Sanilac,43.5589,-82.9455
+48411,Atlas,Genesee,42.94,-83.5369
+48412,Attica,Lapeer,43.0547,-83.1668
+48413,Bad Axe,Huron,43.8067,-83.0054
+48414,Bancroft,Shiawassee,42.882,-84.1207
+48415,Birch Run,Saginaw,43.2649,-83.7903
+48416,Brown City,Sanilac,43.2171,-82.9978
+48417,Burt,Saginaw,43.2404,-83.9511
+48418,Byron,Shiawassee,42.8059,-83.973
+48419,Carsonville,Sanilac,43.4258,-82.6022
+48420,Clio,Genesee,43.1779,-83.7249
+48421,Columbiaville,Lapeer,43.1503,-83.3811
+48422,Croswell,Sanilac,43.2622,-82.6337
+48423,Davison,Genesee,43.0348,-83.5268
+48426,Decker,Sanilac,43.4775,-83.0638
+48427,Deckerville,Sanilac,43.5151,-82.7191
+48428,Dryden,Lapeer,42.9378,-83.1501
+48429,Durand,Shiawassee,42.9117,-83.9877
+48430,Fenton,Genesee,42.7851,-83.7294
+48432,Filion,Huron,43.9014,-82.9825
+48433,Flushing,Genesee,43.072,-83.8424
+48434,Forestville,Sanilac,43.6632,-82.6133
+48435,Fostoria,Tuscola,43.2645,-83.3796
+48436,Gaines,Genesee,42.8813,-83.8855
+48437,Genesee,Genesee,43.1123,-83.6154
+48438,Goodrich,Genesee,42.9147,-83.4845
+48439,Grand Blanc,Genesee,42.9282,-83.6264
+48440,Hadley,Lapeer,42.9545,-83.4033
+48441,Harbor Beach,Huron,43.8312,-82.6886
+48442,Holly,Oakland,42.7905,-83.6127
+48444,Imlay City,Lapeer,43.0425,-83.0708
+48445,Kinde,Huron,43.948,-82.9755
+48446,Lapeer,Lapeer,43.0579,-83.3332
+48449,Lennon,Genesee,42.9693,-83.9279
+48450,Lexington,Sanilac,43.2435,-82.5301
+48451,Linden,Genesee,42.8104,-83.7993
+48453,Marlette,Sanilac,43.3399,-83.0573
+48454,Melvin,Sanilac,43.193,-82.8393
+48455,Metamora,Lapeer,42.9414,-83.2891
+48456,Minden City,Sanilac,43.6814,-82.7299
+48457,Montrose,Genesee,43.1754,-83.8824
+48458,Mount Morris,Genesee,43.116,-83.6895
+48460,New Lothrop,Shiawassee,43.1388,-83.9851
+48461,North Branch,Lapeer,43.2069,-83.2267
+48462,Ortonville,Oakland,42.8409,-83.4288
+48463,Otisville,Genesee,43.1706,-83.5172
+48464,Otter Lake,Lapeer,43.2183,-83.4242
+48465,Palms,Sanilac,43.6257,-82.7017
+48466,Peck,Sanilac,43.2694,-82.8193
+48467,Port Austin,Huron,44.0223,-82.9984
+48468,Port Hope,Huron,43.928,-82.7529
+48469,Port Sanilac,Sanilac,43.4329,-82.5468
+48470,Ruth,Huron,43.7404,-82.7414
+48471,Sandusky,Sanilac,43.4055,-82.8409
+48472,Snover,Sanilac,43.4886,-82.9301
+48473,Swartz Creek,Genesee,42.9468,-83.817
+48475,Ubly,Huron,43.6896,-82.964
+48476,Vernon,Shiawassee,42.9406,-84.0328
+48480,Grand Blanc,Genesee,42.918,-83.617
+48501,Flint,Genesee,42.9659,-83.7808
+48502,Flint,Genesee,43.0151,-83.6948
+48503,Flint,Genesee,43.0128,-83.6914
+48504,Flint,Genesee,43.0573,-83.7498
+48505,Flint,Genesee,43.0634,-83.7001
+48506,Flint,Genesee,43.0653,-83.631
+48507,Flint,Genesee,42.9821,-83.734
+48509,Burton,Genesee,43.0259,-83.6041
+48519,Burton,Genesee,42.9859,-83.6135
+48529,Burton,Genesee,42.9744,-83.6629
+48531,Flint,Genesee,43.002,-83.6925
+48532,Flint,Genesee,43.0111,-83.803
+48550,Flint,Genesee,43.0349,-83.6887
+48551,Flint,Genesee,42.979,-83.7131
+48552,Flint,Genesee,42.9779,-83.7131
+48553,Flint,Genesee,42.9736,-83.7203
+48554,Flint,Genesee,42.9722,-83.7946
+48555,Flint,Genesee,43.0113,-83.7108
+48556,Flint,Genesee,43.0327,-83.6463
+48557,Flint,Genesee,43.0806,-83.7837
+48601,Saginaw,Saginaw,43.4047,-83.9156
+48602,Saginaw,Saginaw,43.4248,-83.9745
+48603,Saginaw,Saginaw,43.4631,-84.0297
+48604,Saginaw,Saginaw,43.4732,-83.9514
+48605,Saginaw,Saginaw,43.4588,-84.0518
+48606,Saginaw,Saginaw,43.3485,-84.0326
+48607,Saginaw,Saginaw,43.4301,-83.9319
+48608,Saginaw,Saginaw,43.3485,-84.0326
+48609,Saginaw,Saginaw,43.3869,-84.0926
+48610,Alger,Ogemaw,44.1395,-84.1872
+48611,Auburn,Bay,43.608,-84.1027
+48612,Beaverton,Gladwin,43.8866,-84.4241
+48613,Bentley,Bay,43.9267,-84.1053
+48614,Brant,Saginaw,43.2548,-84.2978
+48615,Breckenridge,Gratiot,43.3935,-84.5023
+48616,Chesaning,Saginaw,43.1824,-84.1122
+48617,Clare,Clare,43.8223,-84.7635
+48618,Coleman,Midland,43.7494,-84.5911
+48619,Comins,Oscoda,44.8264,-84.0261
+48620,Edenville,Midland,43.7774,-84.3813
+48621,Fairview,Oscoda,44.7205,-84.0525
+48622,Farwell,Clare,43.8342,-84.8754
+48623,Freeland,Saginaw,43.5161,-84.1822
+48624,Gladwin,Gladwin,44.0296,-84.4968
+48625,Harrison,Clare,44.0285,-84.7729
+48626,Hemlock,Saginaw,43.4099,-84.2266
+48627,Higgins Lake,Roscommon,44.3871,-84.7013
+48628,Hope,Midland,43.7882,-84.3296
+48629,Houghton Lake,Roscommon,44.3147,-84.7647
+48630,Houghton Lake Heights,Roscommon,44.3275,-84.7745
+48631,Kawkawlin,Bay,43.6794,-83.9927
+48632,Lake,Clare,43.8575,-85.0219
+48633,Lake George,Clare,43.9634,-84.947
+48634,Linwood,Bay,43.7714,-84.0513
+48635,Lupton,Ogemaw,44.3976,-83.9905
+48636,Luzerne,Oscoda,44.6001,-84.2931
+48637,Merrill,Saginaw,43.3939,-84.3308
+48638,Saginaw,Gladwin,43.4343,-84.0091
+48640,Midland,Midland,43.6376,-84.268
+48641,Midland,Midland,43.5383,-84.3878
+48642,Midland,Midland,43.6375,-84.1979
+48647,Mio,Oscoda,44.6665,-84.1353
+48649,Oakley,Saginaw,43.1505,-84.2094
+48650,Pinconning,Bay,43.8491,-84.0082
+48651,Prudenville,Roscommon,44.2974,-84.6627
+48652,Rhodes,Gladwin,43.8517,-84.2134
+48653,Roscommon,Roscommon,44.4839,-84.6601
+48654,Rose City,Ogemaw,44.4167,-84.1256
+48655,Saint Charles,Saginaw,43.2863,-84.1598
+48656,Saint Helen,Roscommon,44.3665,-84.4247
+48657,Sanford,Midland,43.7204,-84.3954
+48658,Standish,Arenac,43.9733,-83.9433
+48659,Sterling,Arenac,44.0669,-84.0505
+48661,West Branch,Ogemaw,44.279,-84.2286
+48662,Wheeler,Gratiot,43.3962,-84.4243
+48663,Saginaw,Saginaw,43.4195,-83.9508
+48667,Midland,Midland,43.6156,-84.2472
+48670,Midland,Midland,43.6375,-84.2568
+48674,Midland,Midland,43.6129,-84.1971
+48686,Midland,Midland,43.6473,-84.3873
+48701,Akron,Tuscola,43.5844,-83.5393
+48703,Au Gres,Arenac,44.0338,-83.702
+48705,Barton City,Alcona,44.702,-83.5994
+48706,Bay City,Bay,43.6088,-83.953
+48707,Bay City,Bay,43.7378,-83.9333
+48708,Bay City,Bay,43.5821,-83.8781
+48710,University Center,Bay,43.5566,-83.9943
+48720,Bay Port,Huron,43.8377,-83.3525
+48721,Black River,Alcona,44.8138,-83.3407
+48722,Bridgeport,Saginaw,43.3553,-83.8549
+48723,Caro,Tuscola,43.4833,-83.3835
+48724,Carrollton,Saginaw,43.4586,-83.9303
+48725,Caseville,Huron,43.9429,-83.2659
+48726,Cass City,Tuscola,43.5797,-83.1733
+48727,Clifford,Lapeer,43.31,-83.1741
+48728,Curran,Alcona,44.7336,-83.832
+48729,Deford,Tuscola,43.4735,-83.1702
+48730,East Tawas,Iosco,44.3008,-83.4776
+48731,Elkton,Huron,43.8344,-83.1786
+48732,Essexville,Bay,43.6069,-83.8217
+48733,Fairgrove,Tuscola,43.5126,-83.5835
+48734,Frankenmuth,Saginaw,43.341,-83.7475
+48735,Gagetown,Tuscola,43.6543,-83.2628
+48737,Glennie,Alcona,44.5582,-83.6899
+48738,Greenbush,Alcona,44.548,-83.3269
+48739,Hale,Iosco,44.3819,-83.8359
+48740,Harrisville,Alcona,44.6546,-83.3424
+48741,Kingston,Tuscola,43.3982,-83.1847
+48742,Lincoln,Alcona,44.7111,-83.3947
+48743,Long Lake,Iosco,44.4197,-83.8719
+48744,Mayville,Tuscola,43.3562,-83.3725
+48745,Mikado,Alcona,44.5833,-83.4355
+48746,Millington,Tuscola,43.2718,-83.5619
+48747,Munger,Bay,43.5286,-83.7672
+48748,National City,Iosco,44.3137,-83.6839
+48749,Omer,Arenac,44.0499,-83.843
+48750,Oscoda,Iosco,44.4465,-83.3619
+48754,Owendale,Huron,43.7206,-83.2307
+48755,Pigeon,Huron,43.8179,-83.2755
+48756,Prescott,Ogemaw,44.21,-84.0212
+48757,Reese,Tuscola,43.4531,-83.7015
+48758,Richville,Tuscola,43.4073,-83.6762
+48759,Sebewaing,Huron,43.7289,-83.4366
+48760,Silverwood,Lapeer,43.3141,-83.272
+48761,South Branch,Ogemaw,44.5014,-83.8686
+48762,Spruce,Alcona,44.8224,-83.5044
+48763,Tawas City,Iosco,44.2675,-83.5449
+48764,Tawas City,Iosco,44.2665,-83.5192
+48765,Turner,Arenac,44.1105,-83.7019
+48766,Twining,Arenac,44.1293,-83.8491
+48767,Unionville,Tuscola,43.6473,-83.4699
+48768,Vassar,Tuscola,43.3691,-83.5844
+48770,Whittemore,Iosco,44.2325,-83.8068
+48787,Frankenmuth,Saginaw,43.335,-83.7494
+48801,Alma,Gratiot,43.3809,-84.6635
+48804,Mount Pleasant,Isabella,43.6406,-84.8474
+48805,Okemos,Ingham,42.5992,-84.372
+48806,Ashley,Gratiot,43.1891,-84.488
+48807,Bannister,Gratiot,43.1615,-84.3597
+48808,Bath,Clinton,42.8206,-84.4545
+48809,Belding,Ionia,43.0885,-85.2313
+48811,Carson City,Montcalm,43.1695,-84.8653
+48812,Cedar Lake,Montcalm,43.4138,-84.9753
+48813,Charlotte,Eaton,42.5702,-84.8352
+48815,Clarksville,Ionia,42.8302,-85.2494
+48816,Cohoctah,Livingston,42.7598,-83.9486
+48817,Corunna,Shiawassee,43.0414,-84.0276
+48818,Crystal,Montcalm,43.2624,-84.8993
+48819,Dansville,Ingham,42.5505,-84.2939
+48820,Dewitt,Clinton,42.8428,-84.5797
+48821,Dimondale,Eaton,42.6501,-84.6486
+48822,Eagle,Clinton,42.8263,-84.759
+48823,East Lansing,Ingham,42.7388,-84.4764
+48824,East Lansing,Ingham,42.7283,-84.4882
+48825,East Lansing,Ingham,42.7238,-84.4648
+48826,East Lansing,Ingham,42.737,-84.4839
+48827,Eaton Rapids,Eaton,42.5166,-84.6565
+48829,Edmore,Montcalm,43.4116,-85.028
+48830,Elm Hall,Gratiot,43.3639,-84.8362
+48831,Elsie,Clinton,43.0886,-84.3869
+48832,Elwell,Gratiot,43.4106,-84.7631
+48833,Eureka,Clinton,43.1036,-84.5139
+48834,Fenwick,Montcalm,43.1497,-85.0666
+48835,Fowler,Clinton,42.9941,-84.76
+48836,Fowlerville,Livingston,42.6614,-84.0721
+48837,Grand Ledge,Eaton,42.7529,-84.7373
+48838,Greenville,Montcalm,43.1793,-85.2497
+48840,Haslett,Ingham,42.7531,-84.3989
+48841,Henderson,Shiawassee,43.1143,-84.2369
+48842,Holt,Ingham,42.6394,-84.5242
+48843,Howell,Livingston,42.6159,-83.9248
+48844,Howell,Livingston,42.6035,-83.9112
+48845,Hubbardston,Ionia,43.0923,-84.8422
+48846,Ionia,Ionia,42.9859,-85.071
+48847,Ithaca,Gratiot,43.2828,-84.6088
+48848,Laingsburg,Shiawassee,42.8627,-84.353
+48849,Lake Odessa,Ionia,42.7863,-85.1357
+48850,Lakeview,Montcalm,43.4269,-85.2924
+48851,Lyons,Ionia,42.9634,-84.9209
+48852,Mcbrides,Montcalm,43.3503,-85.0517
+48853,Maple Rapids,Clinton,43.0992,-84.6898
+48854,Mason,Ingham,42.5796,-84.4561
+48855,Howell,Livingston,42.6871,-83.914
+48856,Middleton,Gratiot,43.1689,-84.7552
+48857,Morrice,Shiawassee,42.8385,-84.1768
+48858,Mount Pleasant,Isabella,43.6013,-84.7736
+48859,Mount Pleasant,Isabella,43.5647,-84.8473
+48860,Muir,Ionia,43.0439,-84.9391
+48861,Mulliken,Eaton,42.7377,-84.8979
+48862,North Star,Gratiot,43.2484,-84.5433
+48864,Okemos,Ingham,42.7053,-84.4187
+48865,Orleans,Ionia,43.0895,-85.1165
+48866,Ovid,Clinton,42.9969,-84.3649
+48867,Owosso,Shiawassee,42.9934,-84.1595
+48870,Palo,Ionia,43.1125,-84.9856
+48871,Perrinton,Gratiot,43.1649,-84.666
+48872,Perry,Shiawassee,42.82,-84.2313
+48873,Pewamo,Ionia,43.0007,-84.8492
+48874,Pompeii,Gratiot,43.1863,-84.6017
+48875,Portland,Ionia,42.8624,-84.9139
+48876,Potterville,Eaton,42.6398,-84.7346
+48877,Riverdale,Gratiot,43.4017,-84.8429
+48878,Rosebush,Isabella,43.6843,-84.7833
+48879,Saint Johns,Clinton,43.0059,-84.5719
+48880,Saint Louis,Gratiot,43.4278,-84.5952
+48881,Saranac,Ionia,42.9357,-85.203
+48882,Shaftsburg,Shiawassee,42.804,-84.2959
+48883,Shepherd,Isabella,43.5657,-84.5873
+48884,Sheridan,Montcalm,43.2126,-85.0468
+48885,Sidney,Montcalm,43.2358,-85.1207
+48886,Six Lakes,Montcalm,43.4337,-85.1416
+48887,Smyrna,Ionia,43.0595,-85.2628
+48888,Stanton,Montcalm,43.3058,-85.0995
+48889,Sumner,Gratiot,43.3091,-84.7907
+48890,Sunfield,Eaton,42.7693,-84.9813
+48891,Vestaburg,Montcalm,43.387,-84.9082
+48892,Webberville,Ingham,42.663,-84.1701
+48893,Weidman,Isabella,43.6453,-85.0046
+48894,Westphalia,Clinton,42.9328,-84.8083
+48895,Williamston,Ingham,42.6967,-84.2926
+48896,Winn,Isabella,43.5234,-84.9017
+48897,Woodland,Barry,42.7057,-85.1326
+48901,Lansing,Ingham,42.7325,-84.5555
+48906,Lansing,Ingham,42.7635,-84.558
+48908,Lansing,Eaton,42.5961,-84.8382
+48909,Lansing,Ingham,42.7325,-84.5555
+48910,Lansing,Ingham,42.7008,-84.549
+48911,Lansing,Ingham,42.6797,-84.5772
+48912,Lansing,Ingham,42.7371,-84.5244
+48913,Lansing,Ingham,42.7325,-84.5555
+48915,Lansing,Ingham,42.7391,-84.5704
+48916,Lansing,Ingham,42.7325,-84.5555
+48917,Lansing,Eaton,42.7376,-84.6244
+48918,Lansing,Ingham,42.7325,-84.5555
+48919,Lansing,Ingham,42.7286,-84.5517
+48922,Lansing,Ingham,42.7325,-84.5587
+48924,Lansing,Ingham,42.7325,-84.5555
+48929,Lansing,Ingham,42.7325,-84.5587
+48930,Lansing,Ingham,42.7325,-84.5587
+48933,Lansing,Ingham,42.7334,-84.5571
+48937,Lansing,Ingham,42.7487,-84.559
+48951,Lansing,Ingham,42.7035,-84.5365
+48956,Lansing,Ingham,42.7325,-84.5587
+48980,Lansing,Ingham,42.7325,-84.5555
+49001,Kalamazoo,Kalamazoo,42.2736,-85.5457
+49002,Portage,Kalamazoo,42.1938,-85.5639
+49003,Kalamazoo,Kalamazoo,42.2454,-85.5299
+49004,Kalamazoo,Kalamazoo,42.3518,-85.5621
+49005,Kalamazoo,Kalamazoo,42.2917,-85.5872
+49006,Kalamazoo,Kalamazoo,42.2922,-85.633
+49007,Kalamazoo,Kalamazoo,42.3024,-85.5882
+49008,Kalamazoo,Kalamazoo,42.2624,-85.6096
+49009,Kalamazoo,Kalamazoo,42.2809,-85.6863
+49010,Allegan,Allegan,42.5256,-85.8661
+49011,Athens,Calhoun,42.103,-85.2317
+49012,Augusta,Kalamazoo,42.3563,-85.354
+49013,Bangor,Van Buren,42.3312,-86.1311
+49014,Battle Creek,Calhoun,42.303,-85.1304
+49015,Battle Creek,Calhoun,42.3028,-85.2128
+49016,Battle Creek,Calhoun,42.2464,-85.0045
+49017,Battle Creek,Calhoun,42.3173,-85.1782
+49018,Battle Creek,Calhoun,42.2464,-85.0045
+49019,Kalamazoo,Kalamazoo,42.2454,-85.5299
+49020,Bedford,Calhoun,42.3953,-85.2322
+49021,Bellevue,Eaton,42.4525,-85.0489
+49022,Benton Harbor,Berrien,42.1086,-86.4234
+49023,Benton Harbor,Berrien,42.1167,-86.4542
+49024,Portage,Kalamazoo,42.1974,-85.6194
+49026,Bloomingdale,Van Buren,42.3842,-85.9568
+49027,Breedsville,Van Buren,42.3465,-86.0725
+49028,Bronson,Branch,41.8643,-85.1838
+49029,Burlington,Calhoun,42.1239,-85.105
+49030,Burr Oak,St. Joseph,41.8459,-85.3345
+49031,Cassopolis,Cass,41.8968,-85.9923
+49032,Centreville,St. Joseph,41.9217,-85.4963
+49033,Ceresco,Calhoun,42.2127,-85.1128
+49034,Climax,Kalamazoo,42.234,-85.3238
+49035,Cloverdale,Barry,42.5951,-85.3086
+49036,Coldwater,Branch,41.9255,-85.0057
+49037,Battle Creek,Calhoun,42.3453,-85.2178
+49038,Coloma,Berrien,42.203,-86.3225
+49039,Hagar Shores,Berrien,42.2248,-86.3723
+49040,Colon,St. Joseph,41.9576,-85.3306
+49041,Comstock,Kalamazoo,42.2867,-85.5133
+49042,Constantine,St. Joseph,41.846,-85.6571
+49043,Covert,Van Buren,42.2911,-86.2743
+49045,Decatur,Van Buren,42.1012,-86.0338
+49046,Delton,Barry,42.5141,-85.4067
+49047,Dowagiac,Cass,41.991,-86.1168
+49048,Kalamazoo,Kalamazoo,42.3189,-85.5152
+49050,Dowling,Barry,42.5015,-85.2495
+49051,East Leroy,Calhoun,42.1961,-85.2311
+49052,Fulton,Kalamazoo,42.1391,-85.3227
+49053,Galesburg,Kalamazoo,42.2948,-85.4237
+49055,Gobles,Van Buren,42.3702,-85.8536
+49056,Grand Junction,Van Buren,42.3761,-86.0541
+49057,Hartford,Van Buren,42.2088,-86.1687
+49058,Hastings,Barry,42.643,-85.2937
+49060,Hickory Corners,Barry,42.4237,-85.3998
+49061,Jones,Cass,41.9129,-85.8341
+49062,Kendall,Van Buren,42.3618,-85.8141
+49063,Lacota,Van Buren,42.4136,-86.1298
+49064,Lawrence,Van Buren,42.2076,-86.0525
+49065,Lawton,Van Buren,42.1545,-85.829
+49066,Leonidas,St. Joseph,42.0294,-85.3497
+49067,Marcellus,Cass,42.0275,-85.7988
+49068,Marshall,Calhoun,42.272,-84.9583
+49070,Martin,Allegan,42.537,-85.6417
+49071,Mattawan,Van Buren,42.2451,-85.7943
+49072,Mendon,St. Joseph,42.0143,-85.4727
+49073,Nashville,Barry,42.5937,-85.122
+49074,Nazareth,Kalamazoo,42.2454,-85.5299
+49075,Nottawa,St. Joseph,41.9189,-85.4489
+49076,Olivet,Eaton,42.4459,-84.8973
+49077,Oshtemo,Kalamazoo,42.2589,-85.6775
+49078,Otsego,Allegan,42.4723,-85.7035
+49079,Paw Paw,Van Buren,42.2349,-85.9005
+49080,Plainwell,Allegan,42.4544,-85.5994
+49081,Portage,Kalamazoo,42.1718,-85.6178
+49082,Quincy,Branch,41.9442,-84.8839
+49083,Richland,Kalamazoo,42.3757,-85.4447
+49084,Riverside,Berrien,42.1834,-86.3828
+49085,Saint Joseph,Berrien,42.064,-86.4783
+49087,Schoolcraft,Kalamazoo,42.1329,-85.6637
+49088,Scotts,Kalamazoo,42.1819,-85.4685
+49089,Sherwood,Branch,42.0107,-85.2408
+49090,South Haven,Van Buren,42.4041,-86.2542
+49091,Sturgis,St. Joseph,41.8089,-85.4264
+49092,Tekonsha,Calhoun,42.0863,-84.9926
+49093,Three Rivers,St. Joseph,41.9596,-85.6371
+49094,Union City,Branch,42.0551,-85.1356
+49095,Vandalia,Cass,41.8955,-85.8755
+49096,Vermontville,Eaton,42.6392,-85.011
+49097,Vicksburg,Kalamazoo,42.1209,-85.5024
+49098,Watervliet,Berrien,42.1938,-86.2604
+49099,White Pigeon,St. Joseph,41.7929,-85.675
+49101,Baroda,Berrien,41.9488,-86.4913
+49102,Berrien Center,Berrien,41.9484,-86.285
+49103,Berrien Springs,Berrien,41.948,-86.354
+49104,Berrien Springs,Berrien,41.9464,-86.3389
+49106,Bridgman,Berrien,41.9362,-86.5543
+49107,Buchanan,Berrien,41.8327,-86.3708
+49111,Eau Claire,Berrien,42.0151,-86.2972
+49112,Edwardsburg,Cass,41.7913,-86.0263
+49113,Galien,Berrien,41.8198,-86.5035
+49115,Harbert,Berrien,41.8771,-86.6302
+49116,Lakeside,Berrien,41.8485,-86.6694
+49117,New Buffalo,Berrien,41.7927,-86.746
+49119,New Troy,Berrien,41.8744,-86.549
+49120,Niles,Berrien,41.8202,-86.2368
+49125,Sawyer,Berrien,41.8829,-86.5885
+49126,Sodus,Berrien,42.0521,-86.3921
+49127,Stevensville,Berrien,42.022,-86.5119
+49128,Three Oaks,Berrien,41.815,-86.6154
+49129,Union Pier,Berrien,41.8255,-86.6911
+49130,Union,Cass,41.7827,-85.8529
+49201,Jackson,Jackson,42.2545,-84.3875
+49202,Jackson,Jackson,42.2634,-84.4083
+49203,Jackson,Jackson,42.229,-84.4132
+49204,Jackson,Jackson,42.2459,-84.4013
+49220,Addison,Lenawee,42.0036,-84.3122
+49221,Adrian,Lenawee,41.9005,-84.0446
+49224,Albion,Calhoun,42.2581,-84.7561
+49227,Allen,Hillsdale,41.957,-84.7677
+49228,Blissfield,Lenawee,41.8276,-83.8773
+49229,Britton,Lenawee,41.9887,-83.8377
+49230,Brooklyn,Jackson,42.1044,-84.2414
+49232,Camden,Hillsdale,41.7361,-84.7245
+49233,Cement City,Lenawee,42.0604,-84.3254
+49234,Clarklake,Jackson,42.1235,-84.3521
+49235,Clayton,Lenawee,41.8636,-84.2147
+49236,Clinton,Lenawee,42.0639,-83.9442
+49237,Concord,Jackson,42.1875,-84.6529
+49238,Deerfield,Lenawee,41.8909,-83.7847
+49239,Frontier,Hillsdale,41.7825,-84.6047
+49240,Grass Lake,Jackson,42.2711,-84.194
+49241,Hanover,Jackson,42.1025,-84.5848
+49242,Hillsdale,Hillsdale,41.924,-84.6208
+49245,Homer,Calhoun,42.1416,-84.8157
+49246,Horton,Jackson,42.1191,-84.4976
+49247,Hudson,Lenawee,41.8581,-84.338
+49248,Jasper,Lenawee,41.7704,-84.0011
+49249,Jerome,Hillsdale,42.0484,-84.4455
+49250,Jonesville,Hillsdale,41.9798,-84.6451
+49251,Leslie,Ingham,42.4603,-84.4207
+49252,Litchfield,Hillsdale,42.0369,-84.7673
+49253,Manitou Beach,Lenawee,41.9671,-84.2767
+49254,Michigan Center,Jackson,42.2271,-84.3161
+49255,Montgomery,Branch,41.7928,-84.8496
+49256,Morenci,Lenawee,41.7386,-84.2192
+49257,Moscow,Hillsdale,42.0548,-84.5039
+49258,Mosherville,Hillsdale,42.0603,-84.6594
+49259,Munith,Jackson,42.3703,-84.2485
+49261,Napoleon,Jackson,42.1643,-84.2458
+49262,North Adams,Hillsdale,41.9715,-84.5208
+49263,Norvell,Jackson,42.1582,-84.1838
+49264,Onondaga,Ingham,42.4487,-84.5535
+49265,Onsted,Lenawee,42.0295,-84.1839
+49266,Osseo,Hillsdale,41.8384,-84.5974
+49267,Ottawa Lake,Monroe,41.7683,-83.6856
+49268,Palmyra,Lenawee,41.8729,-83.9263
+49269,Parma,Jackson,42.2739,-84.5999
+49270,Petersburg,Monroe,41.8757,-83.6877
+49271,Pittsford,Hillsdale,41.8963,-84.444
+49272,Pleasant Lake,Jackson,42.3903,-84.3428
+49274,Reading,Hillsdale,41.8442,-84.7648
+49276,Riga,Lenawee,41.7953,-83.8011
+49277,Rives Junction,Jackson,42.3887,-84.4589
+49279,Sand Creek,Lenawee,41.8259,-84.1016
+49281,Somerset,Hillsdale,42.023,-84.3794
+49282,Somerset Center,Hillsdale,42.0388,-84.406
+49283,Spring Arbor,Jackson,42.2069,-84.5501
+49284,Springport,Jackson,42.3805,-84.7039
+49285,Stockbridge,Ingham,42.4604,-84.1752
+49286,Tecumseh,Lenawee,41.9953,-83.9555
+49287,Tipton,Lenawee,42.0369,-84.0768
+49288,Waldron,Hillsdale,41.7386,-84.4496
+49289,Weston,Lenawee,41.7683,-84.1076
+49301,Ada,Kent,42.9566,-85.481
+49302,Alto,Kent,42.8243,-85.4256
+49303,Bailey,Muskegon,43.2768,-85.8313
+49304,Baldwin,Lake,43.8894,-85.8819
+49305,Barryton,Mecosta,43.7507,-85.1547
+49306,Belmont,Kent,43.075,-85.5632
+49307,Big Rapids,Mecosta,43.6897,-85.4797
+49309,Bitely,Newaygo,43.7321,-85.8778
+49310,Blanchard,Isabella,43.5228,-85.0589
+49311,Bradley,Allegan,42.633,-85.643
+49312,Brohman,Newaygo,43.6853,-85.8159
+49314,Burnips,Allegan,42.7312,-85.8404
+49315,Byron Center,Kent,42.8016,-85.7136
+49316,Caledonia,Kent,42.8187,-85.5244
+49317,Cannonsburg,Kent,43.0712,-85.4809
+49318,Casnovia,Muskegon,43.2381,-85.8254
+49319,Cedar Springs,Kent,43.2215,-85.5452
+49320,Chippewa Lake,Mecosta,43.7553,-85.2783
+49321,Comstock Park,Kent,43.0578,-85.6845
+49322,Coral,Montcalm,43.3645,-85.3792
+49323,Dorr,Allegan,42.7231,-85.7628
+49325,Freeport,Barry,42.7661,-85.3133
+49326,Gowen,Montcalm,43.2239,-85.3159
+49327,Grant,Newaygo,43.3392,-85.8368
+49328,Hopkins,Allegan,42.6421,-85.7322
+49329,Howard City,Montcalm,43.4083,-85.4856
+49330,Kent City,Kent,43.2362,-85.7399
+49331,Lowell,Kent,42.955,-85.3653
+49332,Mecosta,Mecosta,43.6813,-85.228
+49333,Middleville,Barry,42.6932,-85.4759
+49335,Moline,Allegan,42.737,-85.6635
+49336,Morley,Mecosta,43.506,-85.4473
+49337,Newaygo,Newaygo,43.4198,-85.7594
+49338,Paris,Mecosta,43.7677,-85.5213
+49339,Pierson,Montcalm,43.3355,-85.5134
+49340,Remus,Mecosta,43.6032,-85.1574
+49341,Rockford,Kent,43.1152,-85.5136
+49342,Rodney,Mecosta,43.7379,-85.3219
+49343,Sand Lake,Kent,43.2981,-85.5367
+49344,Shelbyville,Allegan,42.5936,-85.6282
+49345,Sparta,Kent,43.1619,-85.6877
+49346,Stanwood,Mecosta,43.6017,-85.4446
+49347,Trufant,Montcalm,43.3156,-85.3685
+49348,Wayland,Allegan,42.6643,-85.6191
+49349,White Cloud,Newaygo,43.5398,-85.7586
+49351,Rockford,Kent,43.12,-85.56
+49355,Ada,Kent,42.9542,-85.4889
+49356,Ada,Kent,42.9542,-85.4889
+49357,Ada,Kent,42.9542,-85.4889
+49401,Allendale,Ottawa,42.9711,-85.9249
+49402,Branch,Lake,43.9333,-86.0345
+49403,Conklin,Ottawa,43.1494,-85.8538
+49404,Coopersville,Ottawa,43.0601,-85.9517
+49405,Custer,Mason,43.9324,-86.1777
+49406,Douglas,Allegan,42.6369,-86.2022
+49408,Fennville,Allegan,42.5777,-86.1249
+49409,Ferrysburg,Ottawa,43.0809,-86.2154
+49410,Fountain,Mason,44.0363,-86.2169
+49411,Free Soil,Mason,44.112,-86.2652
+49412,Fremont,Newaygo,43.4652,-85.9626
+49413,Fremont,Newaygo,43.5543,-85.8009
+49415,Fruitport,Muskegon,43.1443,-86.1388
+49416,Glenn,Allegan,42.5203,-86.2275
+49417,Grand Haven,Ottawa,43.0378,-86.1912
+49418,Grandville,Kent,42.8939,-85.7619
+49419,Hamilton,Allegan,42.6881,-85.9747
+49420,Hart,Oceana,43.7068,-86.3142
+49421,Hesperia,Oceana,43.5965,-86.0607
+49422,Holland,Ottawa,42.7875,-86.1089
+49423,Holland,Ottawa,42.7692,-86.1164
+49424,Holland,Ottawa,42.8135,-86.1426
+49425,Holton,Muskegon,43.4415,-86.1509
+49426,Hudsonville,Ottawa,42.8748,-85.8751
+49427,Jamestown,Ottawa,42.8267,-85.8444
+49428,Jenison,Ottawa,42.9104,-85.8276
+49429,Jenison,Ottawa,42.9072,-85.792
+49430,Lamont,Ottawa,43.0103,-85.8975
+49431,Ludington,Mason,43.9688,-86.4403
+49434,Macatawa,Ottawa,42.7697,-86.2055
+49435,Marne,Ottawa,43.0532,-85.842
+49436,Mears,Oceana,43.6825,-86.4533
+49437,Montague,Muskegon,43.4242,-86.374
+49440,Muskegon,Muskegon,43.2326,-86.2492
+49441,Muskegon,Muskegon,43.1962,-86.2738
+49442,Muskegon,Muskegon,43.2329,-86.1885
+49443,Muskegon,Muskegon,43.2342,-86.2484
+49444,Muskegon,Muskegon,43.1791,-86.1989
+49445,Muskegon,Muskegon,43.2952,-86.279
+49446,New Era,Oceana,43.5556,-86.3448
+49448,Nunica,Ottawa,43.0883,-86.1028
+49449,Pentwater,Oceana,43.8237,-86.3868
+49450,Pullman,Allegan,42.4651,-86.0799
+49451,Ravenna,Muskegon,43.2091,-85.9648
+49452,Rothbury,Oceana,43.5116,-86.3446
+49453,Saugatuck,Allegan,42.6456,-86.1655
+49454,Scottville,Mason,43.9547,-86.2801
+49455,Shelby,Oceana,43.6079,-86.3615
+49456,Spring Lake,Ottawa,43.0887,-86.1915
+49457,Twin Lake,Muskegon,43.3414,-86.1633
+49458,Walhalla,Mason,43.9536,-86.1148
+49459,Walkerville,Oceana,43.7626,-86.083
+49460,West Olive,Ottawa,42.9099,-86.1317
+49461,Whitehall,Muskegon,43.3904,-86.3315
+49463,Sylvan Beach,Muskegon,43.372,-86.4237
+49464,Zeeland,Ottawa,42.8256,-86.0104
+49468,Grandville,Kent,42.9097,-85.7631
+49501,Grand Rapids,Kent,42.9842,-85.6291
+49502,Grand Rapids,Kent,42.9634,-85.6681
+49503,Grand Rapids,Kent,42.9659,-85.6527
+49504,Grand Rapids,Kent,42.9737,-85.7265
+49505,Grand Rapids,Kent,43.012,-85.6309
+49506,Grand Rapids,Kent,42.944,-85.6213
+49507,Grand Rapids,Kent,42.9318,-85.6542
+49508,Grand Rapids,Kent,42.8894,-85.6219
+49509,Wyoming,Kent,42.9134,-85.7053
+49510,Grand Rapids,Kent,43.0314,-85.5503
+49512,Grand Rapids,Kent,42.8802,-85.5352
+49514,Grand Rapids,Kent,43.0314,-85.5503
+49515,Grand Rapids,Kent,43.0314,-85.5503
+49516,Grand Rapids,Kent,43.0314,-85.5503
+49518,Grand Rapids,Kent,43.0314,-85.5503
+49519,Wyoming,Kent,42.8977,-85.7186
+49523,Grand Rapids,Kent,42.9634,-85.6681
+49525,Grand Rapids,Kent,43.0135,-85.6027
+49528,Grand Rapids,Kent,42.8811,-85.6239
+49530,Grand Rapids,Kent,43.0314,-85.5503
+49534,Grand Rapids,Ottawa,43.0141,-85.7543
+49544,Grand Rapids,Kent,43.0073,-85.7255
+49546,Grand Rapids,Kent,42.928,-85.5483
+49548,Grand Rapids,Kent,42.8697,-85.6628
+49555,Grand Rapids,Kent,42.9634,-85.6681
+49560,Grand Rapids,Kent,43.0314,-85.5503
+49588,Grand Rapids,Kent,43.0314,-85.5503
+49599,Grand Rapids,Kent,43.0314,-85.5503
+49601,Cadillac,Wexford,44.2504,-85.43
+49610,Acme,Grand Traverse,44.7894,-85.4884
+49611,Alba,Antrim,44.9737,-84.9745
+49612,Alden,Antrim,44.8779,-85.2241
+49613,Arcadia,Manistee,44.5232,-86.2061
+49614,Bear Lake,Manistee,44.4311,-86.1425
+49615,Bellaire,Antrim,44.9765,-85.2265
+49616,Benzonia,Benzie,44.5955,-86.0961
+49617,Beulah,Benzie,44.6306,-86.0025
+49618,Boon,Wexford,44.2916,-85.6144
+49619,Brethren,Manistee,44.2966,-85.9964
+49620,Buckley,Wexford,44.5199,-85.6935
+49621,Cedar,Leelanau,44.8605,-85.8138
+49622,Central Lake,Antrim,45.0748,-85.2673
+49623,Chase,Lake,43.8892,-85.6356
+49625,Copemish,Manistee,44.4503,-85.8879
+49626,Eastlake,Manistee,44.2413,-86.2913
+49627,Eastport,Antrim,45.1072,-85.3501
+49628,Elberta,Benzie,44.6194,-86.2265
+49629,Elk Rapids,Antrim,44.8955,-85.4082
+49630,Empire,Leelanau,44.8144,-85.9999
+49631,Evart,Osceola,43.8888,-85.2649
+49632,Falmouth,Missaukee,44.2529,-85.017
+49633,Fife Lake,Grand Traverse,44.5721,-85.2531
+49634,Filer City,Manistee,44.2153,-86.2873
+49635,Frankfort,Benzie,44.6311,-86.2212
+49636,Glen Arbor,Leelanau,44.8734,-85.9887
+49637,Grawn,Grand Traverse,44.6428,-85.7113
+49638,Harrietta,Wexford,44.2972,-85.7396
+49639,Hersey,Osceola,43.8481,-85.4059
+49640,Honor,Benzie,44.6954,-86.0376
+49642,Idlewild,Lake,43.8872,-85.7759
+49643,Interlochen,Grand Traverse,44.6518,-85.8022
+49644,Irons,Lake,44.0966,-85.939
+49645,Kaleva,Manistee,44.3692,-86.0467
+49646,Kalkaska,Kalkaska,44.7355,-85.1207
+49648,Kewadin,Antrim,45.0126,-85.3539
+49649,Kingsley,Grand Traverse,44.5756,-85.5262
+49650,Lake Ann,Benzie,44.7317,-85.8528
+49651,Lake City,Missaukee,44.3767,-85.0946
+49653,Lake Leelanau,Leelanau,44.9856,-85.7329
+49654,Leland,Leelanau,45.0793,-85.9896
+49655,Leroy,Osceola,44.0457,-85.43
+49656,Luther,Lake,44.0545,-85.6826
+49657,Mc Bain,Missaukee,44.2172,-85.2283
+49659,Mancelona,Antrim,44.9116,-85.0634
+49660,Manistee,Manistee,44.2635,-86.1825
+49663,Manton,Wexford,44.4152,-85.4202
+49664,Maple City,Leelanau,44.859,-85.8814
+49665,Marion,Osceola,44.0463,-85.155
+49666,Mayfield,Grand Traverse,44.6261,-85.5287
+49667,Merritt,Missaukee,44.3433,-84.9446
+49668,Mesick,Wexford,44.4075,-85.7061
+49670,Northport,Leelanau,45.1157,-85.6173
+49673,Old Mission,Grand Traverse,44.9559,-85.49
+49674,Omena,Leelanau,45.0556,-85.589
+49675,Onekama,Manistee,44.3646,-86.21
+49676,Rapid City,Kalkaska,44.8449,-85.2943
+49677,Reed City,Osceola,43.8868,-85.513
+49679,Sears,Osceola,43.8776,-85.1465
+49680,South Boardman,Kalkaska,44.6401,-85.2472
+49682,Suttons Bay,Leelanau,44.9656,-85.6423
+49683,Thompsonville,Benzie,44.5198,-85.946
+49684,Traverse City,Grand Traverse,44.694,-85.6763
+49685,Traverse City,Grand Traverse,44.8162,-85.5751
+49686,Traverse City,Grand Traverse,44.7631,-85.6206
+49688,Tustin,Osceola,44.1072,-85.4901
+49689,Wellston,Manistee,44.2133,-85.9555
+49690,Williamsburg,Grand Traverse,44.802,-85.4347
+49696,Traverse City,Grand Traverse,44.8162,-85.5751
+49701,Mackinaw City,Cheboygan,45.7777,-84.7298
+49705,Afton,Cheboygan,45.3637,-84.4695
+49706,Alanson,Emmet,45.4405,-84.7924
+49707,Alpena,Alpena,45.079,-83.4602
+49709,Atlanta,Montmorency,44.9924,-84.148
+49710,Barbeau,Chippewa,46.2848,-84.2173
+49711,Bay Shore,Charlevoix,45.3583,-85.0973
+49712,Boyne City,Charlevoix,45.2052,-85.0183
+49713,Boyne Falls,Charlevoix,45.2116,-84.8916
+49715,Brimley,Chippewa,46.3891,-84.6981
+49716,Brutus,Cheboygan,45.5068,-84.7467
+49717,Burt Lake,Cheboygan,45.4408,-84.7112
+49718,Carp Lake,Emmet,45.7424,-84.7735
+49719,Cedarville,Mackinac,46.0024,-84.3488
+49720,Charlevoix,Charlevoix,45.2654,-85.2297
+49721,Cheboygan,Cheboygan,45.608,-84.4867
+49722,Conway,Emmet,45.4167,-84.867
+49723,Cross Village,Emmet,45.6254,-85.0419
+49724,Dafter,Chippewa,46.327,-84.3878
+49725,De Tour Village,Chippewa,45.9939,-83.9396
+49726,Drummond Island,Chippewa,46.0055,-83.7367
+49727,East Jordan,Charlevoix,45.1539,-85.1387
+49728,Eckerman,Chippewa,46.4088,-85.0136
+49729,Ellsworth,Antrim,45.1599,-85.2633
+49730,Elmira,Otsego,45.0645,-84.8562
+49733,Frederic,Crawford,44.8382,-84.6824
+49734,Gaylord,Otsego,45.0275,-84.6748
+49735,Gaylord,Otsego,45.0125,-84.6723
+49736,Goetzville,Chippewa,46.079,-84.145
+49737,Good Hart,Emmet,45.5802,-85.1137
+49738,Grayling,Crawford,44.671,-84.6913
+49739,Grayling,Crawford,44.683,-84.6104
+49740,Harbor Springs,Emmet,45.5251,-85.0062
+49743,Hawks,Presque Isle,45.2975,-83.8542
+49744,Herron,Alpena,45.0124,-83.6535
+49745,Hessel,Mackinac,46.0217,-84.4284
+49746,Hillman,Montmorency,45.0691,-83.9468
+49747,Hubbard Lake,Alpena,44.8947,-83.6059
+49748,Hulbert,Chippewa,46.3908,-85.1764
+49749,Indian River,Cheboygan,45.427,-84.5956
+49751,Johannesburg,Otsego,45.0152,-84.3857
+49752,Kinross,Chippewa,46.275,-84.5148
+49753,Lachine,Alpena,45.0429,-83.7491
+49755,Levering,Emmet,45.6377,-84.7986
+49756,Lewiston,Montmorency,44.8538,-84.2973
+49757,Mackinac Island,Mackinac,45.8578,-84.6245
+49759,Millersburg,Presque Isle,45.4309,-84.0854
+49760,Moran,Mackinac,46.0441,-85.0078
+49761,Mullett Lake,Cheboygan,45.5595,-84.5221
+49762,Naubinway,Mackinac,46.126,-85.4462
+49764,Oden,Emmet,45.4236,-84.8281
+49765,Onaway,Presque Isle,45.3365,-84.2123
+49766,Ossineke,Alpena,44.9104,-83.4592
+49768,Paradise,Chippewa,46.5951,-85.0973
+49769,Pellston,Emmet,45.5703,-84.8425
+49770,Petoskey,Emmet,45.3559,-84.9133
+49774,Pickford,Chippewa,46.1559,-84.3663
+49775,Pointe Aux Pins,Mackinac,45.7549,-84.447
+49776,Posen,Presque Isle,45.2233,-83.6393
+49777,Presque Isle,Presque Isle,45.2969,-83.5023
+49779,Rogers City,Presque Isle,45.4123,-83.8355
+49780,Rudyard,Chippewa,46.2585,-84.8004
+49781,Saint Ignace,Mackinac,45.9985,-84.6978
+49782,Beaver Island,Charlevoix,45.6684,-85.5473
+49783,Sault Sainte Marie,Chippewa,46.4151,-84.2854
+49784,Kincheloe,Chippewa,46.4108,-84.3365
+49785,Kincheloe,Chippewa,46.1815,-84.4054
+49786,Kincheloe,Chippewa,46.4108,-84.3365
+49788,Kincheloe,Chippewa,46.2627,-84.4626
+49791,Topinabee,Cheboygan,45.4838,-84.5936
+49792,Tower,Cheboygan,45.3588,-84.2953
+49793,Trout Lake,Chippewa,46.1936,-85.019
+49795,Vanderbilt,Otsego,45.1532,-84.6511
+49796,Walloon Lake,Charlevoix,45.2661,-84.9337
+49797,Waters,Otsego,44.8702,-84.6598
+49799,Wolverine,Cheboygan,45.2861,-84.6065
+49801,Iron Mountain,Dickinson,45.8219,-88.0683
+49802,Kingsford,Dickinson,45.8006,-88.0773
+49805,Allouez,Keweenaw,47.2879,-88.4129
+49806,Au Train,Alger,46.4446,-86.9115
+49807,Bark River,Delta,45.6956,-87.2073
+49808,Big Bay,Marquette,46.8158,-87.7285
+49812,Carney,Menominee,45.5917,-87.5439
+49814,Champion,Marquette,46.4685,-87.8306
+49815,Channing,Dickinson,46.1546,-88.0772
+49816,Chatham,Alger,46.3477,-86.929
+49817,Cooks,Schoolcraft,45.8997,-86.5307
+49818,Cornell,Delta,45.9104,-87.2237
+49819,Arnold,Marquette,46.0508,-87.4921
+49820,Curtis,Mackinac,46.2048,-85.7865
+49821,Daggett,Menominee,45.4887,-87.6079
+49822,Deerton,Alger,46.427,-87.0497
+49825,Eben Junction,Alger,46.3549,-86.9701
+49826,Rumely,Alger,46.3483,-87.0332
+49827,Engadine,Mackinac,46.204,-85.6005
+49829,Escanaba,Delta,45.7659,-87.089
+49831,Felch,Dickinson,45.9972,-87.8257
+49833,Little Lake,Marquette,46.2888,-87.3418
+49834,Foster City,Dickinson,45.9438,-87.7584
+49835,Garden,Delta,45.7549,-86.5776
+49836,Germfask,Schoolcraft,46.2363,-85.9159
+49837,Gladstone,Delta,45.8813,-87.1152
+49838,Gould City,Mackinac,46.0747,-85.7338
+49839,Grand Marais,Alger,46.6529,-85.9836
+49840,Gulliver,Schoolcraft,46.0115,-86.0214
+49841,Gwinn,Marquette,46.3311,-87.4397
+49845,Harris,Menominee,45.6922,-87.3513
+49847,Hermansville,Menominee,45.7149,-87.6227
+49848,Ingalls,Menominee,45.3748,-87.6206
+49849,Ishpeming,Marquette,46.4387,-87.7091
+49852,Loretto,Dickinson,45.7772,-87.8151
+49853,Mc Millan,Luce,46.297,-85.7307
+49854,Manistique,Schoolcraft,46.0062,-86.2555
+49855,Marquette,Marquette,46.5786,-87.4545
+49858,Menominee,Menominee,45.1343,-87.6215
+49861,Michigamme,Marquette,46.5308,-88.0914
+49862,Munising,Alger,46.3994,-86.6983
+49863,Nadeau,Menominee,45.6089,-87.5529
+49864,Nahma,Delta,45.8424,-86.6558
+49865,National Mine,Marquette,46.6041,-87.6148
+49866,Negaunee,Marquette,46.5007,-87.5829
+49868,Newberry,Luce,46.3438,-85.515
+49870,Norway,Dickinson,45.7862,-87.9047
+49871,Palmer,Marquette,46.4416,-87.5764
+49872,Perkins,Delta,45.9925,-87.0792
+49873,Perronville,Menominee,45.841,-87.4816
+49874,Powers,Menominee,45.6792,-87.5319
+49876,Quinnesec,Dickinson,45.7999,-87.9922
+49877,Ralph,Dickinson,46.1297,-87.7367
+49878,Rapid River,Delta,45.9107,-86.8845
+49879,Republic,Marquette,46.368,-87.9938
+49880,Rock,Delta,46.0503,-87.1331
+49881,Sagola,Dickinson,46.0813,-88.0676
+49883,Seney,Schoolcraft,46.388,-85.9708
+49884,Shingleton,Alger,46.3512,-86.4823
+49885,Skandia,Marquette,46.349,-87.2481
+49886,Spalding,Menominee,45.6958,-87.511
+49887,Stephenson,Menominee,45.4166,-87.6258
+49891,Trenary,Alger,46.1947,-86.9502
+49892,Vulcan,Dickinson,45.7623,-87.8168
+49893,Wallace,Menominee,45.3017,-87.5805
+49894,Wells,Delta,45.7849,-87.0734
+49895,Wetmore,Alger,46.3535,-86.6345
+49896,Wilson,Menominee,45.6649,-87.3997
+49901,Ahmeek,Keweenaw,47.2933,-88.3897
+49902,Alpha,Iron,46.0438,-88.3771
+49903,Amasa,Iron,46.2321,-88.4508
+49905,Atlantic Mine,Houghton,47.0937,-88.6613
+49908,Baraga,Baraga,46.8048,-88.5758
+49910,Bergland,Ontonagon,46.5881,-89.5973
+49911,Bessemer,Gogebic,46.4802,-90.0515
+49912,Bruce Crossing,Ontonagon,46.528,-89.168
+49913,Calumet,Houghton,47.2439,-88.4588
+49915,Caspian,Iron,46.0643,-88.6329
+49916,Chassell,Houghton,47.002,-88.5546
+49917,Copper City,Houghton,47.2842,-88.3875
+49918,Copper Harbor,Keweenaw,47.4688,-87.8884
+49919,Covington,Baraga,46.5413,-88.5371
+49920,Crystal Falls,Iron,46.1093,-88.3505
+49921,Dodgeville,Houghton,47.0914,-88.5809
+49922,Dollar Bay,Houghton,47.1196,-88.5115
+49925,Ewen,Ontonagon,46.5404,-89.3145
+49927,Gaastra,Iron,46.0526,-88.5917
+49929,Greenland,Ontonagon,46.7809,-89.1146
+49930,Hancock,Houghton,47.1367,-88.5654
+49931,Houghton,Houghton,47.1158,-88.558
+49934,Hubbell,Houghton,47.1733,-88.4293
+49935,Iron River,Iron,46.093,-88.646
+49938,Ironwood,Gogebic,46.4638,-90.1588
+49942,Kearsarge,Houghton,47.2694,-88.4184
+49945,Lake Linden,Houghton,47.1784,-88.2973
+49946,Lanse,Baraga,46.7704,-88.421
+49947,Marenisco,Gogebic,46.3551,-89.6774
+49948,Mass City,Ontonagon,46.7474,-89.0649
+49950,Mohawk,Keweenaw,47.3526,-88.2889
+49952,Nisula,Houghton,46.7748,-88.8799
+49953,Ontonagon,Ontonagon,46.8275,-89.3485
+49955,Painesdale,Houghton,47.0404,-88.6704
+49958,Pelkie,Houghton,46.7949,-88.6251
+49959,Ramsay,Gogebic,46.4727,-89.9976
+49960,Rockland,Ontonagon,46.7537,-89.1958
+49961,Sidnaw,Houghton,46.5047,-88.7085
+49962,Skanee,Baraga,46.8747,-88.1732
+49963,South Range,Houghton,47.0719,-88.652
+49964,Stambaugh,Iron,46.0797,-88.629
+49965,Toivola,Houghton,46.9109,-88.8532
+49967,Trout Creek,Ontonagon,46.4864,-89.027
+49968,Wakefield,Gogebic,46.4752,-89.9424
+49969,Watersmeet,Gogebic,46.2542,-89.2108
+49970,Watton,Baraga,46.5413,-88.6049
+49971,White Pine,Ontonagon,46.7538,-89.584

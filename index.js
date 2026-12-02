@@ -32,11 +32,6 @@ async function initialize() {
     const response = await fetch('./mi_stations.csv');
     if (!response.ok) throw new Error(`Could not load station data (${response.status}).`);
     const rows = parseCSV(await response.text());
-    const cities = [...new Set(rows.map(row => row.City.trim()).filter(Boolean))].sort();
-    const suggestions = document.querySelector('#cities');
-    suggestions.replaceChildren(...cities.map(city => {
-      const option = document.createElement('option'); option.value = city; return option;
-    }));
     const stations = rows.filter(s => s.Latitude.trim() && s.Longitude.trim()
       && Number.isFinite(Number(s.Latitude)) && Number.isFinite(Number(s.Longitude))
       && Math.abs(Number(s.Latitude)) <= 90 && Math.abs(Number(s.Longitude)) <= 180);
@@ -76,6 +71,7 @@ async function initialize() {
     search.addEventListener('input', render);
     reset.addEventListener('click', () => { search.value = ''; render(); });
     render();
+    await setupAddressSuggestions(document.querySelector('#trip-form'));
     initializePlanner(map);
   } catch (error) {
     status.textContent = `${error.message} Start the planner with .venv/bin/python server.py and open http://localhost:8000.`;
@@ -83,6 +79,54 @@ async function initialize() {
   }
 }
 initialize();
+
+// City and ZIP suggestions come from mi_zipcodes.csv (every Michigan ZIP and its post office city).
+async function setupAddressSuggestions(form) {
+  const response = await fetch('./mi_zipcodes.csv');
+  if (!response.ok) throw new Error(`Could not load Michigan ZIP codes (${response.status}).`);
+  const zips = parseCSV(await response.text());
+  const option = (value, label) => {
+    const element = document.createElement('option');
+    element.value = value;
+    if (label) element.label = label;
+    return element;
+  };
+  const cities = [...new Set(zips.map(zip => zip.city))].sort();
+  document.querySelector('#mi-cities').replaceChildren(...cities.map(city => option(city)));
+
+  for (const end of ['start', 'end']) {
+    const cityInput = form.elements[`${end}_city`];
+    const zipInput = form.elements[`${end}_zip`];
+    const zipList = document.querySelector(`#${end}-zips`);
+    // Offer the chosen city's ZIP codes first; with no city yet, offer them all.
+    const updateZips = () => {
+      const city = cityInput.value.trim().toLowerCase();
+      const inCity = zips.filter(zip => zip.city.toLowerCase() === city);
+      zipList.replaceChildren(...(inCity.length ? inCity : zips).map(zip => option(zip.zip, zip.city)));
+    };
+    cityInput.addEventListener('input', updateZips);
+    zipInput.addEventListener('input', () => {
+      const match = zips.find(zip => zip.zip === zipInput.value.trim());
+      if (match && !cityInput.value.trim()) {
+        cityInput.value = match.city;
+        updateZips();
+      }
+    });
+    updateZips();
+  }
+}
+
+function readTrip(form) {
+  const fields = Object.fromEntries(new FormData(form));
+  const trip = {};
+  for (const [key, value] of Object.entries(fields)) {
+    if (!/^(start|end)_/.test(key)) trip[key] = value;
+  }
+  for (const end of ['start', 'end']) {
+    trip[end] = { street: fields[`${end}_street`], city: fields[`${end}_city`], zip: fields[`${end}_zip`] };
+  }
+  return trip;
+}
 
 function initializePlanner(map) {
   const form = document.querySelector('#trip-form');
@@ -107,11 +151,11 @@ function initializePlanner(map) {
     const current = ++requestId;
     route.clearLayers(); itinerary.replaceChildren();
     button.disabled = true;
-    message.textContent = 'Finding roads and planning charging stops… This may take a minute.';
+    message.textContent = 'Checking addresses, finding roads and planning charging stops… This may take a minute.';
     try {
       const response = await fetch('/api/plan', {
         method: 'POST', headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify(Object.fromEntries(new FormData(form)))
+        body: JSON.stringify(readTrip(form))
       });
       if (current !== requestId) return;
       if (response.status === 501 || response.status === 404) throw new Error('Start the Python planner with .venv/bin/python server.py. The static file server cannot run algorithms.');

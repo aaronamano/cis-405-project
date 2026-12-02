@@ -8,11 +8,10 @@ from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 import math
 from dataclasses import asdict
 from functools import lru_cache
-from statistics import median
-import csv
 
 from ev_algorithms import greedy_plan, dp_plan, bnb_plan
 from ev_data import Vehicle, load_stations, build_trip, road_route, RoutingError
+from geocode import geocode_address, GeocodingError
 
 ROOT = Path(__file__).resolve().parent
 
@@ -22,38 +21,9 @@ def stations():
     return load_stations(str(ROOT / 'mi_stations.csv'))
 
 
-@lru_cache(maxsize=1)
-def city_locations():
-    cities = {}
-    with (ROOT / 'mi_stations.csv').open(newline='', encoding='utf-8-sig') as source:
-        for row in csv.DictReader(source):
-            name = row.get('City', '').strip()
-            try:
-                lat, lon = float(row['Latitude']), float(row['Longitude'])
-            except (ValueError, KeyError):
-                continue
-            if name and 41 <= lat <= 49 and -91 <= lon <= -82:
-                cities.setdefault(name.casefold(), []).append((name, lat, lon))
-    return {key: (rows[0][0], (median(r[1] for r in rows), median(r[2] for r in rows))) for key, rows in cities.items()}
-
-
-def endpoint(value):
-    if not isinstance(value, str):
-        raise ValueError('Enter a Michigan city or latitude, longitude.')
-    value = value.strip()
-    city = value.casefold()
-    for suffix in (', michigan', ', mi'):
-        if city.endswith(suffix):
-            city = city[:-len(suffix)].strip()
-    if city in city_locations():
-        return city_locations()[city]
-    try:
-        lat, lon = map(float, value.split(','))
-        if not (41 <= lat <= 49 and -91 <= lon <= -82):
-            raise ValueError()
-        return value, (lat, lon)
-    except ValueError:
-        raise ValueError('Choose a suggested Michigan city or enter valid Michigan latitude, longitude.')
+def address_point(body, key, who):
+    place = geocode_address(body.get(key), who)
+    return place.label, (place.lat, place.lon)
 
 
 def number(body, key, low, high):
@@ -72,10 +42,6 @@ def plan_trip(body):
     algorithm = body.get('algorithm')
     if algorithm not in ('greedy', 'dp', 'bnb'):
         raise ValueError('Choose a supported algorithm.')
-    start, start_point = endpoint(body.get('start'))
-    end, end_point = endpoint(body.get('end'))
-    if start_point == end_point:
-        raise ValueError('Choose different start and end destinations.')
     capacity = number(body, 'capacity', 5, 200)
     delta = number(body, 'delta', .5, 10)
     if abs(capacity / delta - round(capacity / delta)) > 1e-8:
@@ -89,8 +55,13 @@ def plan_trip(body):
     limit = number(body, 'candidates', 1, 8 if algorithm == 'bnb' else 40)
     if not limit.is_integer():
         raise ValueError('Candidate limit must be a whole number.')
-    trip = build_trip(stations(), start, end, start_point, end_point, vehicle,
-                      number(body, 'corridor', 1, 20), int(limit))
+    corridor = number(body, 'corridor', 1, 20)
+    # Look up addresses last so a bad battery setting doesn't cost two Nominatim requests.
+    start, start_point = address_point(body, 'start', 'Start')
+    end, end_point = address_point(body, 'end', 'End')
+    if start_point == end_point:
+        raise ValueError('The start and end addresses are the same place.')
+    trip = build_trip(stations(), start, end, start_point, end_point, vehicle, corridor, int(limit))
     inst = trip.instance
     plan = {'dp': dp_plan, 'greedy': greedy_plan,
             'bnb': lambda inst: bnb_plan(inst, node_limit=100000)}[algorithm](inst)
@@ -148,7 +119,7 @@ class Handler(SimpleHTTPRequestHandler):
             result, code = plan_trip(body), 200
         except (ValueError, TypeError) as error:
             result, code = {'error': str(error)}, 400
-        except RoutingError as error:
+        except (RoutingError, GeocodingError) as error:
             result, code = {'error': str(error)}, 503
         except Exception:
             import traceback

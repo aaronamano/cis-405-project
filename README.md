@@ -19,13 +19,29 @@ that service. No GraphML file is needed. The public service may be unavailable
 or rate limited; failures are shown in the interface. Set `OSRM_URL` to use
 your own OSRM server. API reference: https://project-osrm.org/docs/v5.24.0/api/
 
+## Addresses
+
+Trips start and end at full Michigan street addresses (house number and street,
+city, ZIP code; the state is always Michigan). Each address is checked with
+OpenStreetMap's Nominatim service and is only accepted when that exact house
+number is found in Michigan near the ZIP code, so made-up addresses and
+street-only entries are rejected. Nominatim allows one request per second;
+`geocode.py` waits between requests and caches answers. Set `NOMINATIM_URL` to
+use another Nominatim server.
+
+City and ZIP code suggestions come from `mi_zipcodes.csv`, the Michigan rows of
+the GeoNames US postal code file (https://download.geonames.org/export/zip/,
+CC BY 4.0).
+
 ## Project files
 
 - `index.html`, `index.css`, `index.js`: station map and trip planning interface.
 - `ev_algorithms.py`: greedy, dynamic programming, and branch-and-bound planners.
 - `ev_data.py`: station loading and road-based trip construction.
 - `server.py`: local web server and planning API.
+- `geocode.py`: street address validation and lookup.
 - `mi_stations.csv`: Michigan station dataset.
+- `mi_zipcodes.csv`: Michigan ZIP codes and their cities.
 - `requirements.txt`: Python dependencies.
 
 Planning uses public CCS/J1772 stations with assumed charging powers of 150 kW
