@@ -6,8 +6,11 @@ to the ZIP code the user entered. A street that exists but has no such house
 number, or an address in another state, is rejected the same way a made-up one
 is.
 
-City and ZIP code checks use mi_zipcodes.csv (Michigan rows of the GeoNames
-US postal code file, CC BY 4.0).
+City and ZIP code checks use two lists:
+    mi_zipcodes.csv  every Michigan ZIP code and its post office city (GeoNames, CC BY 4.0)
+    mi_places.csv    every Michigan city, village, CDP and township (US Census Bureau gazetteer)
+A ZIP code belongs to one post office city, so a city like Farmington Hills
+(whose ZIP codes are listed under Farmington) only appears in the Census list.
 """
 import csv
 import json
@@ -26,9 +29,16 @@ from urllib.request import Request, urlopen
 NOMINATIM_URL = os.environ.get('NOMINATIM_URL', 'https://nominatim.openstreetmap.org').rstrip('/')
 USER_AGENT = 'CIS405-EV-Planner/1.0'
 ZIP_FILE = Path(__file__).resolve().parent / 'mi_zipcodes.csv'
+PLACES_FILE = Path(__file__).resolve().parent / 'mi_places.csv'
 MIN_SECONDS_BETWEEN_REQUESTS = 1.1   # Nominatim allows one request per second
 MAX_MILES_FROM_ZIP = 15              # rural ZIP areas, especially in the UP, are large
 HOUSE_AND_STREET = re.compile(r'^(\d+[a-z]?)\s+(\S.*)$', re.IGNORECASE)
+
+ONES = ['one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten', 'eleven',
+        'twelve', 'thirteen', 'fourteen', 'fifteen', 'sixteen', 'seventeen', 'eighteen', 'nineteen']
+TENS = {'twenty': 20, 'thirty': 30}
+NUMBER_WORD = re.compile(
+    rf"\b(?:({'|'.join(TENS)})(?:[- ]({'|'.join(ONES[:9])}))?|({'|'.join(ONES)}))\b", re.IGNORECASE)
 
 
 class AddressError(ValueError):
@@ -52,10 +62,22 @@ def zip_codes():
         return {row['zip']: row for row in csv.DictReader(source)}
 
 
+def city_key(name):
+    """Comparable form of a city name, so "St. Joseph", "Saint Joseph" and "st joseph" match."""
+    key = ' '.join(name.casefold().replace('.', ' ').split())
+    key = re.sub(r'^st ', 'saint ', key)
+    key = re.sub(r'^mt ', 'mount ', key)
+    return re.sub(r' (charter )?(twp|township)$', ' township', key)
+
+
 @lru_cache(maxsize=1)
 def city_names():
-    """Lowercase name -> properly capitalized name, for every Michigan postal city."""
-    return {row['city'].casefold(): row['city'] for row in zip_codes().values()}
+    """city_key -> display name, for every Michigan post office city and Census place."""
+    names = {city_key(row['city']): row['city'] for row in zip_codes().values()}
+    with PLACES_FILE.open(newline='', encoding='utf-8') as source:
+        for row in csv.DictReader(source):
+            names.setdefault(city_key(row['name']), row['name'])
+    return names
 
 
 def miles_between(lat1, lon1, lat2, lon2):
@@ -85,6 +107,20 @@ def nominatim_search(params):
             _last_request = time.monotonic()
 
 
+def number_words_to_digits(street):
+    """"31555 W Eleven Mile Rd" -> "31555 W 11 Mile Rd".
+
+    OpenStreetMap names Metro Detroit's mile roads with digits ("West 11 Mile Road"),
+    and Nominatim does not treat "Eleven" and "11" as the same word.
+    """
+    def to_digits(match):
+        tens, ones, small = match.groups()
+        if small:
+            return str(ONES.index(small.lower()) + 1)
+        return str(TENS[tens.lower()] + (ONES.index(ones.lower()) + 1 if ones else 0))
+    return NUMBER_WORD.sub(to_digits, street)
+
+
 def read_fields(fields, who):
     """Check the form fields and return (house number, street, city, ZIP code)."""
     if not isinstance(fields, dict):
@@ -96,11 +132,11 @@ def read_fields(fields, who):
     match = HOUSE_AND_STREET.match(street)
     if not match:
         raise AddressError(f'{who}: the address needs a house number and a street, for example "20900 Oakwood Blvd".')
-    if city.casefold() not in city_names():
-        raise AddressError(f'{who}: "{city}" is not a Michigan city. Choose one from the suggestions.')
+    if city_key(city) not in city_names():
+        raise AddressError(f'{who}: "{city}" is not a Michigan city, village or township. Choose one from the suggestions.')
     if zip_code not in zip_codes():
         raise AddressError(f'{who}: "{zip_code}" is not a Michigan ZIP code.')
-    return match.group(1), street, city_names()[city.casefold()], zip_code
+    return match.group(1), street, city_names()[city_key(city)], zip_code
 
 
 def is_exact_match(place, house_number, zip_code):
@@ -120,17 +156,22 @@ def is_exact_match(place, house_number, zip_code):
 def geocode_address(fields, who='Address'):
     """Return the Location of a Michigan street address, or raise AddressError."""
     house_number, street, city, zip_code = read_fields(fields, who)
-    # The city in a mailing address is not always the name OpenStreetMap uses
-    # (a township vs. its post office), so fall back to street + ZIP alone.
-    searches = (
-        (('street', street), ('city', city), ('state', 'Michigan'), ('postalcode', zip_code)),
-        (('street', street), ('city', city), ('state', 'Michigan')),
-        (('street', street), ('state', 'Michigan'), ('postalcode', zip_code)),
-    )
-    for params in searches:
-        for place in nominatim_search(params):
-            if is_exact_match(place, house_number, zip_code):
-                road = place['address'].get('road', street.split(' ', 1)[1])
-                label = f'{house_number} {road}, {city}, MI {zip_code}'
-                return Location(label, float(place['lat']), float(place['lon']))
+    # Try the street as typed, then with spelled-out numbers as digits ("Eleven Mile" -> "11 Mile").
+    spellings = [street]
+    if number_words_to_digits(street) != street:
+        spellings.append(number_words_to_digits(street))
+    for spelling in spellings:
+        # The city in a mailing address is not always the name OpenStreetMap uses
+        # (a township vs. its post office), so fall back to street + ZIP alone.
+        searches = (
+            (('street', spelling), ('city', city), ('state', 'Michigan'), ('postalcode', zip_code)),
+            (('street', spelling), ('city', city), ('state', 'Michigan')),
+            (('street', spelling), ('state', 'Michigan'), ('postalcode', zip_code)),
+        )
+        for params in searches:
+            for place in nominatim_search(params):
+                if is_exact_match(place, house_number, zip_code):
+                    road = place['address'].get('road', spelling.split(' ', 1)[1])
+                    label = f'{house_number} {road}, {city}, MI {zip_code}'
+                    return Location(label, float(place['lat']), float(place['lon']))
     raise AddressError(f"{who}: couldn't find {street}, {city}, MI {zip_code}. Check the house number, street and ZIP code.")

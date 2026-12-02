@@ -29,9 +29,21 @@ street-only entries are rejected. Nominatim allows one request per second;
 `geocode.py` waits between requests and caches answers. Set `NOMINATIM_URL` to
 use another Nominatim server.
 
-City and ZIP code suggestions come from `mi_zipcodes.csv`, the Michigan rows of
-the GeoNames US postal code file (https://download.geonames.org/export/zip/,
-CC BY 4.0).
+City and ZIP code suggestions come from two lists:
+
+- `mi_zipcodes.csv`: the Michigan rows of the GeoNames US postal code file
+  (https://download.geonames.org/export/zip/, CC BY 4.0). Each ZIP code has one
+  post office city.
+- `mi_places.csv`: Michigan cities, villages, census-designated places and
+  townships with their center points, from the US Census Bureau 2025 Gazetteer
+  place and county subdivision files
+  (https://www.census.gov/geographies/reference-files/time-series/geo/gazetteer-files.html,
+  public domain).
+
+Both are needed because many cities share a post office with a neighbor. For
+example, Farmington Hills addresses use Farmington ZIP codes, so Farmington Hills
+is only in the Census list, and its ZIP suggestions are the ZIP codes within 5
+miles of its center.
 
 ## Project files
 
@@ -42,6 +54,7 @@ CC BY 4.0).
 - `geocode.py`: street address validation and lookup.
 - `mi_stations.csv`: Michigan station dataset.
 - `mi_zipcodes.csv`: Michigan ZIP codes and their cities.
+- `mi_places.csv`: Michigan cities, villages and townships with center points.
 - `requirements.txt`: Python dependencies.
 
 Planning uses public CCS/J1772 stations with assumed charging powers of 150 kW

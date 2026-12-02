@@ -80,28 +80,75 @@ async function initialize() {
 }
 initialize();
 
-// City and ZIP suggestions come from mi_zipcodes.csv (every Michigan ZIP and its post office city).
+// City and ZIP suggestions come from two lists:
+//   mi_zipcodes.csv  every Michigan ZIP code and its post office city
+//   mi_places.csv    every Census city, village, CDP and township, with its center point
+// Cities like Farmington Hills have no ZIP codes of their own (the post office is
+// Farmington), so their ZIP suggestions are the ZIP codes close to the city's center.
+const NEARBY_ZIP_MILES = 5;
+
+// Same rules as city_key() in geocode.py, so "St. Joseph" and "Saint Joseph" match.
+function cityKey(name) {
+  return name.toLowerCase().replace(/\./g, ' ').split(/\s+/).filter(Boolean).join(' ')
+    .replace(/^st /, 'saint ')
+    .replace(/^mt /, 'mount ')
+    .replace(/ (charter )?(twp|township)$/, ' township');
+}
+
+function milesBetween(a, b) {
+  const rad = Math.PI / 180;
+  const dLat = (b.lat - a.lat) * rad, dLon = (b.lon - a.lon) * rad;
+  const h = Math.sin(dLat / 2) ** 2 + Math.cos(a.lat * rad) * Math.cos(b.lat * rad) * Math.sin(dLon / 2) ** 2;
+  return 2 * 3958.8 * Math.asin(Math.sqrt(h));
+}
+
+async function loadCSV(path, what) {
+  const response = await fetch(path);
+  if (!response.ok) throw new Error(`Could not load ${what} (${response.status}).`);
+  const rows = parseCSV(await response.text());
+  rows.forEach(row => { row.lat = Number(row.lat); row.lon = Number(row.lon); });
+  return rows;
+}
+
 async function setupAddressSuggestions(form) {
-  const response = await fetch('./mi_zipcodes.csv');
-  if (!response.ok) throw new Error(`Could not load Michigan ZIP codes (${response.status}).`);
-  const zips = parseCSV(await response.text());
+  const [zips, places] = await Promise.all([
+    loadCSV('./mi_zipcodes.csv', 'Michigan ZIP codes'),
+    loadCSV('./mi_places.csv', 'Michigan cities')
+  ]);
   const option = (value, label) => {
     const element = document.createElement('option');
     element.value = value;
     if (label) element.label = label;
     return element;
   };
-  const cities = [...new Set(zips.map(zip => zip.city))].sort();
-  document.querySelector('#mi-cities').replaceChildren(...cities.map(city => option(city)));
+  // Post office names win when both lists have the same city.
+  const cities = new Map();
+  places.forEach(place => cities.set(cityKey(place.name), place.name));
+  zips.forEach(zip => cities.set(cityKey(zip.city), zip.city));
+  const cityOptions = [...cities.values()].sort().map(city => option(city));
+  document.querySelector('#mi-cities').replaceChildren(...cityOptions);
+
+  // The city's own ZIP codes first, then other ZIP codes near the city's center, closest first.
+  const zipsFor = city => {
+    const key = cityKey(city);
+    const own = zips.filter(zip => cityKey(zip.city) === key);
+    const centers = places.filter(place => cityKey(place.name) === key);
+    const nearby = zips
+      .filter(zip => !own.includes(zip))
+      .map(zip => ({ zip, miles: Math.min(...centers.map(center => milesBetween(zip, center))) }))
+      .filter(item => item.miles <= NEARBY_ZIP_MILES)
+      .sort((a, b) => a.miles - b.miles)
+      .map(item => item.zip);
+    return [...own, ...nearby];
+  };
 
   for (const end of ['start', 'end']) {
     const cityInput = form.elements[`${end}_city`];
     const zipInput = form.elements[`${end}_zip`];
     const zipList = document.querySelector(`#${end}-zips`);
-    // Offer the chosen city's ZIP codes first; with no city yet, offer them all.
+    // With no city (or one we don't know) yet, offer every ZIP code.
     const updateZips = () => {
-      const city = cityInput.value.trim().toLowerCase();
-      const inCity = zips.filter(zip => zip.city.toLowerCase() === city);
+      const inCity = zipsFor(cityInput.value);
       zipList.replaceChildren(...(inCity.length ? inCity : zips).map(zip => option(zip.zip, zip.city)));
     };
     cityInput.addEventListener('input', updateZips);
