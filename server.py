@@ -56,7 +56,6 @@ def plan_trip(body):
     if not limit.is_integer():
         raise ValueError('Candidate limit must be a whole number.')
     corridor = number(body, 'corridor', 1, 20)
-    # Look up addresses last so a bad battery setting doesn't cost two Nominatim requests.
     start, start_point = address_point(body, 'start', 'Start')
     end, end_point = address_point(body, 'end', 'End')
     if start_point == end_point:

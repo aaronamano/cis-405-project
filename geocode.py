@@ -1,17 +1,4 @@
-"""Turn a structured Michigan street address into coordinates.
-
-Addresses are looked up with OpenStreetMap's Nominatim service. An address is
-only accepted when Nominatim finds that exact house number, in Michigan, close
-to the ZIP code the user entered. A street that exists but has no such house
-number, or an address in another state, is rejected the same way a made-up one
-is.
-
-City and ZIP code checks use two lists:
-    mi_zipcodes.csv  every Michigan ZIP code and its post office city (GeoNames, CC BY 4.0)
-    mi_places.csv    every Michigan city, village, CDP and township (US Census Bureau gazetteer)
-A ZIP code belongs to one post office city, so a city like Farmington Hills
-(whose ZIP codes are listed under Farmington) only appears in the Census list.
-"""
+"""Look up structured Michigan street addresses with Nominatim."""
 import csv
 import json
 import math
@@ -30,8 +17,8 @@ NOMINATIM_URL = os.environ.get('NOMINATIM_URL', 'https://nominatim.openstreetmap
 USER_AGENT = 'CIS405-EV-Planner/1.0'
 ZIP_FILE = Path(__file__).resolve().parent / 'mi_zipcodes.csv'
 PLACES_FILE = Path(__file__).resolve().parent / 'mi_places.csv'
-MIN_SECONDS_BETWEEN_REQUESTS = 1.1   # Nominatim allows one request per second
-MAX_MILES_FROM_ZIP = 15              # rural ZIP areas, especially in the UP, are large
+MIN_SECONDS_BETWEEN_REQUESTS = 1.1
+MAX_MILES_FROM_ZIP = 15
 HOUSE_AND_STREET = re.compile(r'^(\d+[a-z]?)\s+(\S.*)$', re.IGNORECASE)
 
 ONES = ['one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten', 'eleven',
@@ -42,11 +29,11 @@ NUMBER_WORD = re.compile(
 
 
 class AddressError(ValueError):
-    """The address is invalid or does not exist."""
+    pass
 
 
 class GeocodingError(RuntimeError):
-    """The geocoding service could not be reached."""
+    pass
 
 
 @dataclass(frozen=True)
@@ -63,7 +50,6 @@ def zip_codes():
 
 
 def city_key(name):
-    """Comparable form of a city name, so "St. Joseph", "Saint Joseph" and "st joseph" match."""
     key = ' '.join(name.casefold().replace('.', ' ').split())
     key = re.sub(r'^st ', 'saint ', key)
     key = re.sub(r'^mt ', 'mount ', key)
@@ -72,7 +58,6 @@ def city_key(name):
 
 @lru_cache(maxsize=1)
 def city_names():
-    """city_key -> display name, for every Michigan post office city and Census place."""
     names = {city_key(row['city']): row['city'] for row in zip_codes().values()}
     with PLACES_FILE.open(newline='', encoding='utf-8') as source:
         for row in csv.DictReader(source):
@@ -92,7 +77,6 @@ _last_request = 0.0
 
 @lru_cache(maxsize=256)
 def nominatim_search(params):
-    """One rate-limited Nominatim search. params is a tuple of (key, value) pairs so it can be cached."""
     global _last_request
     query = urlencode(params + (('countrycodes', 'us'), ('format', 'jsonv2'), ('addressdetails', 1), ('limit', 5)))
     with _lock:
@@ -108,11 +92,6 @@ def nominatim_search(params):
 
 
 def number_words_to_digits(street):
-    """"31555 W Eleven Mile Rd" -> "31555 W 11 Mile Rd".
-
-    OpenStreetMap names Metro Detroit's mile roads with digits ("West 11 Mile Road"),
-    and Nominatim does not treat "Eleven" and "11" as the same word.
-    """
     def to_digits(match):
         tens, ones, small = match.groups()
         if small:
@@ -122,7 +101,6 @@ def number_words_to_digits(street):
 
 
 def read_fields(fields, who):
-    """Check the form fields and return (house number, street, city, ZIP code)."""
     if not isinstance(fields, dict):
         raise AddressError(f'{who}: enter a street address, city and ZIP code.')
     street = ' '.join(str(fields.get('street', '')).split())
@@ -144,7 +122,7 @@ def is_exact_match(place, house_number, zip_code):
     if address.get('ISO3166-2-lvl4') != 'US-MI':
         return False
     if address.get('house_number', '').casefold() != house_number.casefold():
-        return False                       # Nominatim fell back to the street or the city
+        return False
     postcode = address.get('postcode', '')[:5]
     if postcode and postcode != zip_code:
         return False
@@ -154,15 +132,11 @@ def is_exact_match(place, house_number, zip_code):
 
 
 def geocode_address(fields, who='Address'):
-    """Return the Location of a Michigan street address, or raise AddressError."""
     house_number, street, city, zip_code = read_fields(fields, who)
-    # Try the street as typed, then with spelled-out numbers as digits ("Eleven Mile" -> "11 Mile").
     spellings = [street]
     if number_words_to_digits(street) != street:
         spellings.append(number_words_to_digits(street))
     for spelling in spellings:
-        # The city in a mailing address is not always the name OpenStreetMap uses
-        # (a township vs. its post office), so fall back to street + ZIP alone.
         searches = (
             (('street', spelling), ('city', city), ('state', 'Michigan'), ('postalcode', zip_code)),
             (('street', spelling), ('city', city), ('state', 'Michigan')),

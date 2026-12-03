@@ -80,14 +80,8 @@ async function initialize() {
 }
 initialize();
 
-// City and ZIP suggestions come from two lists:
-//   mi_zipcodes.csv  every Michigan ZIP code and its post office city
-//   mi_places.csv    every Census city, village, CDP and township, with its center point
-// Cities like Farmington Hills have no ZIP codes of their own (the post office is
-// Farmington), so their ZIP suggestions are the ZIP codes close to the city's center.
 const NEARBY_ZIP_MILES = 5;
 
-// Same rules as city_key() in geocode.py, so "St. Joseph" and "Saint Joseph" match.
 function cityKey(name) {
   return name.toLowerCase().replace(/\./g, ' ').split(/\s+/).filter(Boolean).join(' ')
     .replace(/^st /, 'saint ')
@@ -121,14 +115,12 @@ async function setupAddressSuggestions(form) {
     if (label) element.label = label;
     return element;
   };
-  // Post office names win when both lists have the same city.
   const cities = new Map();
   places.forEach(place => cities.set(cityKey(place.name), place.name));
   zips.forEach(zip => cities.set(cityKey(zip.city), zip.city));
   const cityOptions = [...cities.values()].sort().map(city => option(city));
   document.querySelector('#mi-cities').replaceChildren(...cityOptions);
 
-  // The city's own ZIP codes first, then other ZIP codes near the city's center, closest first.
   const zipsFor = city => {
     const key = cityKey(city);
     const own = zips.filter(zip => cityKey(zip.city) === key);
@@ -146,7 +138,6 @@ async function setupAddressSuggestions(form) {
     const cityInput = form.elements[`${end}_city`];
     const zipInput = form.elements[`${end}_zip`];
     const zipList = document.querySelector(`#${end}-zips`);
-    // With no city (or one we don't know) yet, offer every ZIP code.
     const updateZips = () => {
       const inCity = zipsFor(cityInput.value);
       zipList.replaceChildren(...(inCity.length ? inCity : zips).map(zip => option(zip.zip, zip.city)));

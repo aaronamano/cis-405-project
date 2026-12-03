@@ -1,0 +1,98 @@
+﻿Major roads: 11,384 nodes, 18,152 edges
+With local streets: 16,182 nodes, 32,097 edges (495 s to download and merge)
+
+=== [major roads] Trip I1: Dearborn -> Grand Rapids ===
+Greedy
+  Total time :   2.34 h  (drive 2.34 h + charging + stop overhead 0.00 h)
+  Stops      : 0
+Dynamic programming
+  Total time :   2.34 h  (drive 2.34 h + charging + stop overhead 0.00 h)
+  Stops      : 0
+
+=== [major roads] Trip I2: Dearborn -> Traverse City ===
+Greedy
+  Total time :   5.09 h  (drive 4.53 h + charging + stop overhead 0.55 h)
+  Stops      : 1
+    1. Clare, MI (DC fast)               17.0 ->  75.0 kWh (150 kW,  33.2 min)
+Dynamic programming
+  Total time :   4.35 h  (drive 4.05 h + charging + stop overhead 0.29 h)
+  Stops      : 1
+    1. Randy Wise Toyota - DCFC (DC fast)  48.0 ->  67.0 kWh (150 kW,  17.6 min)
+
+=== [major roads] Trip I3: Dearborn -> Marquette ===
+Greedy
+  Total time :   8.23 h  (drive 7.07 h + charging + stop overhead 1.16 h)
+  Stops      : 2
+    1. 2980 Cook Rd (DC fast)            17.0 ->  75.0 kWh (150 kW,  33.2 min)
+    2. Andys Seney Bar (DC fast)          9.0 ->  75.0 kWh (150 kW,  36.4 min)
+Dynamic programming
+  Total time :   7.95 h  (drive 7.07 h + charging + stop overhead 0.88 h)
+  Stops      : 2
+    1. 2980 Cook Rd (DC fast)            17.0 ->  74.0 kWh (150 kW,  32.8 min)
+    2. Andys Seney Bar (DC fast)          8.0 ->  33.0 kWh (150 kW,  20.0 min)
+
+=== [major roads] Trip I4: Grand Rapids -> Marquette ===
+Greedy
+  Total time :  17.01 h  (drive 6.95 h + charging + stop overhead 10.07 h)
+  Stops      : 2
+    1. CAMPGROUND EV1$ CAMPGROUND (Level 2)   8.0 ->  75.0 kWh (7.2 kW, 568.3 min)
+    2. Munising City Hall (DC fast)      11.0 ->  75.0 kWh (150 kW,  35.6 min)
+Dynamic programming
+  Total time :   7.13 h  (drive 6.36 h + charging + stop overhead 0.77 h)
+  Stops      : 2
+    1. Family Fare - Gaylord (DC fast)   13.0 ->  65.0 kWh (150 kW,  30.8 min)
+    2. Andys Seney Bar (DC fast)         19.0 ->  33.0 kWh (150 kW,  15.6 min)
+
+Reduced I2: DP = branch-and-bound = 4.37 h, 1,924 B&B nodes
+=== [local streets] Trip I1: Dearborn -> Grand Rapids ===
+Greedy
+  Total time :   2.30 h  (drive 2.30 h + charging + stop overhead 0.00 h)
+  Stops      : 0
+Dynamic programming
+  Total time :   2.30 h  (drive 2.30 h + charging + stop overhead 0.00 h)
+  Stops      : 0
+
+=== [local streets] Trip I2: Dearborn -> Traverse City ===
+Greedy
+  Total time :   5.08 h  (drive 4.53 h + charging + stop overhead 0.55 h)
+  Stops      : 1
+    1. Clare, MI (DC fast)               17.0 ->  75.0 kWh (150 kW,  33.2 min)
+Dynamic programming
+  Total time :   4.34 h  (drive 4.05 h + charging + stop overhead 0.29 h)
+  Stops      : 1
+    1. Randy Wise Toyota - DCFC (DC fast)  48.0 ->  67.0 kWh (150 kW,  17.6 min)
+
+=== [local streets] Trip I3: Dearborn -> Marquette ===
+Greedy
+  Total time :   8.22 h  (drive 7.06 h + charging + stop overhead 1.16 h)
+  Stops      : 2
+    1. 2980 Cook Rd (DC fast)            17.0 ->  75.0 kWh (150 kW,  33.2 min)
+    2. Andys Seney Bar (DC fast)          9.0 ->  75.0 kWh (150 kW,  36.4 min)
+Dynamic programming
+  Total time :   7.94 h  (drive 7.06 h + charging + stop overhead 0.88 h)
+  Stops      : 2
+    1. 2980 Cook Rd (DC fast)            17.0 ->  75.0 kWh (150 kW,  33.2 min)
+    2. Andys Seney Bar (DC fast)          9.0 ->  33.0 kWh (150 kW,  19.6 min)
+
+=== [local streets] Trip I4: Grand Rapids -> Marquette ===
+Greedy
+  Total time :  17.01 h  (drive 6.94 h + charging + stop overhead 10.07 h)
+  Stops      : 2
+    1. CAMPGROUND EV1$ CAMPGROUND (Level 2)   8.0 ->  75.0 kWh (7.2 kW, 568.3 min)
+    2. Munising City Hall (DC fast)      11.0 ->  75.0 kWh (150 kW,  35.6 min)
+Dynamic programming
+  Total time :   7.12 h  (drive 6.35 h + charging + stop overhead 0.77 h)
+  Stops      : 2
+    1. SUNRISE STORES, SUN #27 - NORTH (DC fast)  28.0 ->  69.0 kWh (150 kW,  26.4 min)
+    2. Andys Seney Bar (DC fast)          8.0 ->  33.0 kWh (150 kW,  20.0 min)
+
+Reduced I2: DP = branch-and-bound = 4.36 h, 1,924 B&B nodes
+        graph trip  start_snap_mi  end_snap_mi  n_chargers  miles  greedy_h  dp_h  time_saved_min  dp_ms  build_s
+  major roads   I1           0.48         0.02          78  155.3      2.34  2.34             0.0   24.5      2.3
+  major roads   I2           0.48         0.24          79  258.8      5.09  4.35            44.5   21.6      2.4
+  major roads   I3           0.48         0.10          78  467.1      8.23  7.95            16.8   21.6      2.6
+  major roads   I4           0.02         0.10          71  410.8     17.01  7.13           593.0   16.3      2.0
+local streets   I1           0.02         0.02          73  155.1      2.30  2.30             0.0   17.6      3.7
+local streets   I2           0.02         0.02          77  258.8      5.08  4.34            44.5   19.6      4.6
+local streets   I3           0.02         0.00          77  466.9      8.22  7.94            16.8   19.7      4.2
+local streets   I4           0.02         0.00          76  410.7     17.01  7.12           593.0   15.8      3.5
